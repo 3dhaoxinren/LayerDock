@@ -1,0 +1,574 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>层序 · LayerDock</title>
+    <link rel="icon" type="image/png" href="__BRAND_ICON__" />
+    <style>
+      /*__STYLE__*/
+    </style>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-symbol">
+            <img src="__BRAND_ICON__" alt="层序看板娘" width="52" height="52" draggable="false" />
+          </span>
+          <div><strong>层序</strong><small>LayerDock</small></div>
+        </div>
+        <nav aria-label="主导航">
+          <span class="nav-label">工作空间</span>
+          <button class="nav-item" data-page="device">
+            <span data-icon="printer"></span>设备概览
+          </button>
+          <button class="nav-item" data-page="files">
+            <span data-icon="layers"></span>切片文件<span
+              class="nav-count"
+              id="nav-file-count"
+              >—</span
+            >
+          </button>
+          <button class="nav-item" data-page="automation">
+            <span data-icon="folder"></span>自动传输<span
+              class="nav-pulse"
+              id="watch-dot"
+              hidden
+            ></span>
+          </button>
+          <button class="nav-item" data-page="activity">
+            <span data-icon="activity"></span>活动记录
+          </button>
+        </nav>
+        <div class="sidebar-bottom">
+          <button class="nav-item" id="app-settings-open"><span data-icon="settings"></span>软件设置</button>
+          <div class="device-mini">
+            <span
+              class="device-mini-icon"
+              id="side-model-fallback"
+              data-icon="printer"
+              aria-hidden="true"
+            ></span>
+            <img id="side-model-image" class="device-mini-image" width="64" height="72" alt="" hidden />
+            <div class="mini-label">
+              <span class="dot" id="side-dot"></span
+              ><span id="side-status">尚未连接</span>
+            </div>
+            <strong id="side-model">选择打印机</strong
+            ><span class="mono" id="side-ip">选择局域网设备</span
+            ><button class="text-button" id="connection-open">
+              管理连接 <span data-icon="arrow"></span>
+            </button>
+          </div>
+          <div class="sidebar-theme">
+            <span data-icon="sun" aria-hidden="true"></span><span>深色主题</span
+            ><button
+              class="icon-button"
+              id="theme-toggle"
+              role="switch"
+              aria-checked="false"
+              aria-label="切换深色模式"
+              title="切换深色模式"
+            >
+              <i></i>
+            </button>
+          </div>
+          <div class="sidebar-footer">
+            <span data-icon="folder" aria-hidden="true"></span
+            ><span>本地工作空间</span>
+          </div>
+        </div>
+      </aside>
+      <main class="workspace">
+        <header class="topbar">
+          <div class="breadcrumb">
+            工作空间<span>/</span><strong id="breadcrumb">切片文件</strong>
+          </div>
+          <div class="topbar-actions">
+            <label class="view-device-label" for="device-switch">当前查看</label>
+            <select id="device-switch" aria-label="当前查看的打印机"><option value="">选择打印机</option></select>
+            <span class="connection-status" id="top-connection"
+              ><i class="dot"></i><span>未连接</span></span
+            ><button class="button small" id="top-connect">
+              <span data-icon="link"></span>连接设备
+            </button>
+          </div>
+        </header>
+        <div class="main-scroll">
+          <section class="page" id="page-files">
+            <div class="page-heading">
+              <div>
+                <h1>切片文件</h1>
+                <p id="upload-target-label">先选择目标打印机，再上传切片。</p>
+              </div>
+              <button class="button primary" id="upload-files">
+                <span data-icon="upload"></span>上传切片
+              </button>
+            </div>
+            <div class="files-summary">
+              <span
+                ><i class="dot" id="files-online-dot"></i
+                ><strong id="files-device">等待连接设备</strong></span
+              ><span class="summary-divider"></span
+              ><span id="file-total">— 个文件</span
+              ><span class="mono" id="file-bytes">—</span>
+            </div>
+            <div class="library">
+              <div class="file-browser">
+                <div class="file-toolbar">
+                  <h2 class="library-tab">全部文件</h2>
+                  <div class="search-field">
+                    <span data-icon="search"></span
+                    ><input
+                      id="file-search"
+                      type="search"
+                      placeholder="搜索文件…"
+                      aria-label="搜索切片"
+                    />
+                  </div>
+                  <select id="file-sort" aria-label="排序方式">
+                    <option value="name">名称排序</option>
+                    <option value="size">大小排序</option></select
+                  ><button
+                    class="icon-button"
+                    id="refresh-files"
+                    title="刷新文件"
+                    aria-label="刷新文件"
+                  >
+                    <span data-icon="refresh"></span>
+                  </button>
+                </div>
+                <div class="file-table-wrap">
+                  <table class="file-table">
+                    <thead>
+                      <tr>
+                        <th>文件名称</th>
+                        <th>大小</th>
+                        <th>位置</th>
+                        <th class="table-arrow"></th>
+                      </tr>
+                    </thead>
+                    <tbody id="file-rows"></tbody>
+                  </table>
+                  <div class="empty-state" id="files-empty">
+                    <div class="empty-icon" data-icon="layers"></div>
+                    <h3>连接你的打印机</h3>
+                    <p>连接后，切片文件会显示在这里。</p>
+                    <button class="button" id="empty-connect">连接设备</button>
+                  </div>
+                </div>
+                <div class="table-footer">
+                  <span id="file-visible">等待读取文件</span
+                  ><span
+                    ><span class="tiny-lock" data-icon="shield"></span
+                    >局域网直连</span
+                  >
+                </div>
+              </div>
+              <aside class="inspector" aria-label="文件详情">
+                <div class="inspector-heading">
+                  <span>模型预览</span><span class="format-tag" id="selected-format">—</span>
+                </div>
+                <div class="preview-stage" id="preview-stage">
+                  <img
+                    id="preview-image"
+                    alt="选中切片的模型预览"
+                    width="290"
+                    height="290"
+                    hidden
+                  />
+                  <div class="preview-placeholder" id="preview-placeholder">
+                    <span data-icon="cube"></span>
+                    <p>选择一个切片</p>
+                  </div>
+                  <span class="preview-caption" id="preview-caption"
+                    >模型缩略图</span
+                  >
+                </div>
+                <p class="secondary preview-status" id="preview-status">
+                  选择切片，查看文件内嵌预览。
+                </p>
+                <div class="inspector-info">
+                  <h2 id="selected-name">尚未选择文件</h2>
+                  <dl class="file-details">
+                    <div>
+                      <dt>文件大小</dt>
+                      <dd id="selected-size">—</dd>
+                    </div>
+                    <div>
+                      <dt>存储位置</dt>
+                      <dd id="selected-source">—</dd>
+                    </div>
+                    <div>
+                      <dt>文件格式</dt>
+                      <dd id="selected-extension">—</dd>
+                    </div>
+                  </dl>
+                  <div class="inspector-actions">
+                    <button class="button" id="rename-file" disabled>
+                      <span data-icon="edit"></span>重命名</button
+                    ><button
+                      class="button danger-subtle"
+                      id="delete-file"
+                      disabled
+                    >
+                      <span data-icon="trash"></span>删除
+                    </button>
+                  </div>
+                  <button class="button primary full" id="start-file" hidden>
+                    <span data-icon="play"></span>开始打印
+                  </button>
+                  <p class="inspector-footnote" id="print-note">
+                    选择切片后查看可用操作
+                  </p>
+                </div>
+              </aside>
+            </div>
+          </section>
+          <section class="page" id="page-device" hidden>
+            <div class="page-heading">
+              <div>
+                <div class="eyebrow">PRINTER OVERVIEW</div>
+                <h1>设备概览</h1>
+                <p>发现局域网打印机，选择设备查看文件与状态。</p>
+              </div>
+              <button class="button" id="overview-connect">
+                <span data-icon="settings"></span>连接设置
+              </button>
+            </div>
+            <section class="overview-fleet" aria-labelledby="overview-fleet-title">
+              <div class="device-panel-heading"><div><h2 id="overview-fleet-title">局域网打印机 <span class="heading-count" id="overview-fleet-count">0</span></h2><p class="secondary" id="overview-scan-status" role="status">启动后自动扫描局域网。</p></div><button class="button small" id="overview-scan"><span data-icon="refresh"></span><span id="overview-scan-label">重新扫描</span></button></div>
+              <div id="overview-devices" class="overview-devices" aria-label="选择打印机"></div>
+              <p id="overview-fleet-empty" class="secondary">正在准备扫描；也可通过连接设置手动输入 IP。</p>
+            </section>
+            <div id="overview-details" hidden>
+            <div class="overview-grid">
+              <div class="machine-panel">
+                <div class="machine-panel-top">
+                  <span class="small-label">当前设备</span
+                  ><span class="badge" id="overview-state">离线</span>
+                </div>
+                <img id="overview-model-image" class="machine-model-image" width="240" height="240" alt="" hidden />
+                <div class="printer-art" id="overview-model-fallback" aria-hidden="true">
+                  <div class="printer-top"></div>
+                  <div class="printer-cover">
+                    <div class="printer-rail"></div>
+                    <div class="printer-plate"></div>
+                    <div class="printer-vat"></div>
+                  </div>
+                  <div class="printer-base"><span>3D</span><i></i></div>
+                </div>
+                <h2 id="overview-model">选择打印机</h2>
+                <p class="mono" id="overview-ip">尚未连接</p>
+                <div class="machine-meta">
+                  <span>固件 <strong id="overview-firmware">—</strong></span
+                  ><span>协议 <strong id="overview-protocol">—</strong></span>
+                </div>
+              </div>
+              <div class="job-panel">
+                <span class="small-label">当前打印任务</span>
+                <h2 id="job-name">等待设备连接</h2>
+                <p class="secondary" id="job-detail">
+                  连接设备后查看任务进度。
+                </p>
+                <div class="job-progress-number">
+                  <span id="job-percent">—</span><small>%</small>
+                </div>
+                <div class="progress-track"><i id="job-progress"></i></div>
+                <div class="job-stat-row">
+                  <span>当前层数<strong id="job-layer">—</strong></span
+                  ><span>设备状态<strong id="job-state">离线</strong></span>
+                </div>
+                <div class="job-controls">
+                  <button class="button" data-control="pause">
+                    <span data-icon="pause"></span>暂停</button
+                  ><button class="button" data-control="resume">
+                    <span data-icon="play"></span>继续</button
+                  ><button class="button danger-subtle" data-control="stop">
+                    <span data-icon="stop"></span>停止打印
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="section-heading"><h2>摄像头与设备设置</h2><span class="secondary">当前设备的实时画面与可用功能</span></div>
+            <div class="device-tools-grid">
+              <section class="camera-panel" aria-label="打印机摄像头">
+                <div class="device-panel-heading"><div><h2>实时画面</h2><p id="camera-description" class="secondary">手动打开，离开本页或最小化后停止。</p></div><button class="button small" id="camera-toggle" disabled>打开摄像头</button></div>
+                <div class="camera-stage"><img id="camera-image" alt="当前打印机摄像头实时画面" width="640" height="360" hidden><div id="camera-placeholder"><span data-icon="camera"></span><p id="camera-message">连接支持摄像头的打印机后查看</p></div></div>
+                <div class="camera-footer"><span id="camera-state">未开启</span><span id="camera-resolution">按需播放 · 节省资源</span></div>
+              </section>
+              <section class="device-settings-panel" aria-label="设备设置">
+                <h2>设备设置</h2>
+                <label class="field-label" for="device-name">设备名称</label>
+                <div class="device-name-editor"><input id="device-name" maxlength="32" placeholder="连接后读取设备名称"><button class="button small" id="device-rename" disabled>保存</button></div>
+                <div class="timelapse-setting"><div><strong>打印延时摄影</strong><p class="secondary" id="timelapse-status">此设备暂不支持</p></div><button class="button small" id="timelapse-toggle" disabled>开启</button></div>
+                <p class="secondary" id="device-settings-note">设备空闲时可修改设置，执行前会确认。</p>
+                <div class="telemetry-grid" id="device-telemetry"></div>
+              </section>
+            </div>
+            <div class="section-heading"><h2>打印历史 <span class="heading-count" id="history-count">0</span></h2><button class="text-button" id="history-refresh" disabled><span data-icon="refresh"></span>读取最近记录</button></div>
+            <div id="device-history" class="device-history"><div class="blank-list">连接设备后，可读取最近 30 条打印记录。</div></div>
+            </div>
+            <div class="section-heading">
+              <h2>最近活动</h2>
+              <button class="text-button" data-page="activity">
+                查看全部 <span data-icon="arrow"></span>
+              </button>
+            </div>
+            <div class="activity-list" id="recent-activity"></div>
+          </section>
+          <section class="page" id="page-automation" hidden>
+            <div class="page-heading">
+              <div>
+                <div class="eyebrow">AUTOMATIC TRANSFER</div>
+                <h1>自动传输</h1>
+                <p>切片完成，自动送达。让输出目录成为打印机的收件箱。</p>
+              </div>
+              <button class="button primary" id="upload-queue">
+                <span data-icon="upload"></span>手动上传
+              </button>
+            </div>
+            <div class="automation-settings">
+              <div class="section-heading no-margin">
+                <div>
+                  <h2 id="rule-editor-title">添加目录绑定</h2>
+                  <p class="secondary">绑定一台设备，或让同型号机器池分担一个目录的切片。</p>
+                </div>
+                <span class="badge" id="monitor-badge">未开启</span>
+              </div>
+              <div class="binding-step-heading"><h3 id="binding-device-label"><span>1</span>选择接收设备</h3><button class="text-button" id="binding-manage">管理设备</button></div>
+              <fieldset class="binding-mode"><legend class="sr-only">分配方式</legend>
+                <label><input type="radio" name="binding-mode" value="single" checked /><span>固定设备</span></label>
+                <label><input type="radio" name="binding-mode" value="pool" /><span>同型号机器池</span></label>
+              </fieldset>
+              <p class="secondary pool-help" id="pool-help" hidden>选择 2–16 台同型号设备。每份切片只发一台，优先分配任务较少的空闲机器；均不可用时等待。仅检查型号和支持格式，不转换切片参数。</p>
+              <select id="monitor-target" aria-label="目录绑定的打印机" hidden></select>
+              <div id="binding-devices" class="binding-devices" role="group" aria-labelledby="binding-device-label"></div>
+              <div class="binding-step-heading"><h3><span>2</span><label for="watch-folder">选择切片输出目录</label></h3></div>
+              <div class="folder-picker">
+                <input
+                  id="watch-folder"
+                  placeholder="选择切片输出文件夹"
+                  readonly
+                /><button class="button" id="choose-folder">
+                  <span data-icon="folder"></span>选择目录
+                </button>
+              </div>
+              <div class="binding-destination" aria-live="polite"><span data-icon="arrow"></span><span id="binding-destination-text">选择上方设备，确定这个目录的接收目标</span></div>
+              <div class="monitor-options">
+                <label class="switch-label"
+                  ><input
+                    type="checkbox"
+                    id="monitor-enabled"
+                    role="switch"
+                    checked
+                  /><span class="switch"></span><span>启用目录监视</span></label
+                ><label class="switch-label"
+                  ><input
+                    type="checkbox"
+                    id="auto-enabled"
+                    role="switch"
+                    checked
+                  /><span class="switch"></span
+                  ><span>自动上传新切片</span></label
+                ><label class="checkbox-label"
+                  ><input
+                    type="checkbox"
+                    id="include-existing"
+                  />包含目录中的已有文件</label
+                >
+              </div>
+              <div class="settings-bottom">
+                <span
+                  ><span data-icon="info"></span>传输完成不会自动开始打印</span
+                ><span class="rule-actions"><button class="button" id="new-monitor">新建规则</button>
+                <button class="button primary" id="save-monitor" disabled>保存绑定</button></span>
+              </div>
+            </div>
+            <div class="section-heading"><h2>已绑定的目录 <span class="heading-count" id="binding-count">0</span></h2><span class="secondary">目录 → 设备 / 机器池</span></div>
+            <div id="monitor-rules" class="monitor-rules"><p class="secondary">尚未添加目录绑定。</p></div>
+            <div class="section-heading">
+              <h2>
+                传输队列 <span class="heading-count" id="queue-count">0</span>
+              </h2>
+              <span class="secondary">上传后不额外读回校验</span>
+            </div>
+            <div class="queue-list" id="queue-list"></div>
+            <p class="secondary queue-help">需要预先指定机器时，先暂停目录规则，再在排队任务中选择目标后启用。传输结果待确认的任务不会自动重发。</p>
+          </section>
+          <section class="page" id="page-activity" hidden>
+            <div class="page-heading">
+              <div>
+                <div class="eyebrow">ACTIVITY</div>
+                <h1>活动记录</h1>
+                <p>连接、文件操作与传输记录。</p>
+              </div>
+            </div>
+            <div class="activity-list" id="all-activity"></div>
+          </section>
+        </div>
+        <footer class="statusbar">
+          <span
+            ><i class="dot" id="footer-dot"></i
+            ><span id="footer-status">就绪</span></span
+          ><span id="footer-transfer">层序 LayerDock · 本地运行</span>
+        </footer>
+      </main>
+    </div>
+    <dialog id="connection-dialog">
+      <form id="connection-form">
+        <div class="dialog-heading">
+          <div>
+            <span class="eyebrow">CONNECTION</span>
+            <h2>我的打印机</h2>
+          </div>
+          <button
+            type="button"
+            class="icon-button"
+            data-close="connection-dialog"
+            aria-label="关闭"
+          >
+            <span data-icon="close"></span>
+          </button>
+        </div>
+        <p class="secondary">电脑和打印机需要连接到同一局域网。</p>
+        <div id="saved-printers" class="saved-printers"></div>
+        <label class="field-label" for="printer-ip">打印机 IPv4 地址</label>
+        <div class="connect-input">
+          <input id="printer-ip" placeholder="192.168.20.19" required /><button
+            class="button primary"
+            id="connect-submit"
+            type="submit"
+          >
+            连接
+          </button>
+        </div>
+        <label class="field-label" for="connection-model">连接方式</label>
+        <select id="connection-model" class="full">
+          <option value="">自动识别（SDCP / CHITU UDP）</option>
+          <option value="EPAX X10 8K/8kW">EPAX X10 8K / 8kW · SMB</option>
+          <option value="EPAX DX10 PRO 8K/8KW">EPAX DX10 PRO 8K / 8KW · SMB</option>
+        </select>
+        <div class="discovery-heading">
+          <span>附近的打印机</span
+          ><span class="rule-actions"><button class="text-button" type="button" id="add-all-printers" disabled>全部添加</button><button class="text-button" type="button" id="discover">
+            <span data-icon="search"></span>搜索局域网
+          </button></span>
+        </div>
+        <div id="discovered-list" class="discovery-list">
+          <p class="secondary">点击搜索，查找可用设备。</p>
+        </div>
+        <div class="dialog-tools">
+          <button type="button" class="text-button" id="terminal-open">
+            <span data-icon="settings"></span>文件读取设置</button
+          ><button
+            type="button"
+            class="text-button danger-text"
+            id="disconnect"
+          >
+            断开连接
+          </button>
+        </div>
+        <p class="form-error" id="connection-error" role="alert"></p>
+      </form>
+    </dialog>
+    <dialog id="terminal-dialog">
+      <form id="terminal-form">
+        <div class="dialog-heading">
+          <div>
+            <span class="eyebrow">FILE ACCESS</span>
+            <h2>文件读取设置</h2>
+          </div>
+          <button
+            class="icon-button"
+            type="button"
+            data-close="terminal-dialog"
+            aria-label="关闭"
+          >
+            <span data-icon="close"></span>
+          </button>
+        </div>
+        <p class="secondary">
+          连接打印机上已开启的维护终端。密码仅加密保存在本机。
+        </p>
+        <div class="form-grid">
+          <label
+            >端口<input
+              type="number"
+              min="1"
+              max="65535"
+              id="terminal-port"
+              required /></label
+          ><label>账号<input id="terminal-user" required /></label>
+        </div>
+        <label class="field-label" for="terminal-password">密码</label
+        ><input
+          id="terminal-password"
+          type="password"
+          autocomplete="new-password"
+          placeholder="留空保留已保存的密码"
+        />
+        <p class="form-hint">终端通信未加密，仅用于可信局域网。</p>
+        <p class="form-error" id="terminal-error" role="alert"></p>
+        <div class="dialog-footer">
+          <button class="button" type="button" data-close="terminal-dialog">
+            取消</button
+          ><button class="button primary" type="submit">保存并读取</button>
+        </div>
+      </form>
+    </dialog>
+    <dialog id="rename-dialog">
+      <form id="rename-form">
+        <div class="dialog-heading">
+          <h2>重命名切片</h2>
+          <button
+            class="icon-button"
+            type="button"
+            data-close="rename-dialog"
+            aria-label="关闭"
+          >
+            <span data-icon="close"></span>
+          </button>
+        </div>
+        <label class="field-label" for="rename-input">文件名称</label
+        ><input id="rename-input" required maxlength="240" />
+        <p class="form-hint">
+          支持中文，未填写扩展名时自动补全 .goo。不会覆盖同名文件。
+        </p>
+        <p class="form-error" id="rename-error" role="alert"></p>
+        <div class="dialog-footer">
+          <button class="button" type="button" data-close="rename-dialog">
+            取消</button
+          ><button class="button primary" type="submit">保存名称</button>
+        </div>
+      </form>
+    </dialog>
+    <dialog id="app-settings-dialog" aria-labelledby="app-settings-title">
+      <div class="dialog-heading"><div><span class="eyebrow">LAYERDOCK</span><h2 id="app-settings-title">软件设置</h2></div><button class="icon-button" data-close="app-settings-dialog" aria-label="关闭"><span data-icon="close"></span></button></div>
+      <div class="settings-section">
+        <label class="field-label" for="app-language">界面语言 / Language</label>
+        <select id="app-language"><option value="zh-CN">简体中文</option><option value="en">English</option></select>
+        <p class="secondary">立即生效，不影响正在进行的传输。</p>
+      </div>
+      <div class="settings-section">
+        <div class="section-heading"><h3>版本与更新</h3><span class="badge mono" id="app-version"></span></div>
+        <label class="toggle-row"><input type="checkbox" id="check-on-startup"><span>启动时检查 GitHub 更新</span></label>
+        <p class="secondary">仅检查正式版。下载和替换程序由你决定。</p>
+        <p id="update-status" role="status"></p><p class="secondary mono" id="update-checked"></p>
+        <div class="settings-actions"><button class="button primary" id="check-update">检查更新</button><button class="button" id="open-release">查看发布页</button><button class="text-button" id="open-repository">GitHub 项目</button></div>
+      </div>
+    </dialog>
+    <div id="toast" class="toast" role="status" hidden></div>
+    <script>
+      /*__CONFIG__*/
+    </script>
+    <script>
+      /*__SCRIPT__*/
+    </script>
+  </body>
+</html>

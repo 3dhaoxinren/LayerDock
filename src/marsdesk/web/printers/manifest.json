@@ -1,0 +1,3984 @@
+{
+  "schema_version": 1,
+  "source_product": "ChituManager",
+  "imported_on": "2026-10-22",
+  "use_scope": "Included at the maintainer's request. Manufacturer artwork retains upstream ownership; see THIRD_PARTY_NOTICES.md. Not covered by the LayerDock MIT license.",
+  "original_source": "Respective printer manufacturers, including ELEGOO, as identified by the project maintainer. Collected through the installed ChituManager catalog.",
+  "matching": "NFKC + casefold + alphanumeric exact aliases; ambiguous aliases do not match.",
+  "models": [
+    {
+      "key": "anycubicphoton",
+      "display_name": "AnyCubic Photon",
+      "brand": "AnyCubic",
+      "aliases": [
+        "AnyCubic Photon",
+        "AnyCubicPhoton"
+      ],
+      "asset": "anycubicphoton.png",
+      "source_group": "MachineConfig",
+      "source_basename": "AnyCubicPhoton.png",
+      "source_sha256": "b7506b17f3ecc520676659b617d39229fe665be59533ccc180d33224396b991e",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "anycubicphotond2",
+      "display_name": "AnyCubic Photon D2",
+      "brand": "AnyCubic",
+      "aliases": [
+        "AnyCubic Photon D2",
+        "AnyCubicPhotonD2",
+        "Photon D2"
+      ],
+      "asset": "anycubicphotond2.png",
+      "source_group": "MachineConfig",
+      "source_basename": "AnyCubicPhotonD2.png",
+      "source_sha256": "79cada7f5ff6698f9c2ceee0f95f775c308eae787d8e23205d7b545e59c686fd",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "anycubicphotonm3",
+      "display_name": "AnyCubic Photon M3",
+      "brand": "AnyCubic",
+      "aliases": [
+        "AnyCubic Photon M3",
+        "AnyCubicPhotonM3",
+        "Photon M3"
+      ],
+      "asset": "anycubicphotonm3.png",
+      "source_group": "MachineConfig",
+      "source_basename": "AnyCubicPhotonM3.png",
+      "source_sha256": "a91a5b68de6fdec957b9888b5e9200d747721ae4cd87aa26b6881dad1804fefd",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "anycubicphotonm3max",
+      "display_name": "AnyCubic Photon M3 Max",
+      "brand": "AnyCubic",
+      "aliases": [
+        "AnyCubic Photon M3 Max",
+        "AnyCubicPhotonM3Max",
+        "Photon M3 Max"
+      ],
+      "asset": "anycubicphotonm3max.png",
+      "source_group": "MachineConfig",
+      "source_basename": "AnyCubicPhotonM3Max.png",
+      "source_sha256": "6d6d72d4e71d022e97d2a1de420db38750c989febcf6655c3d5ad9f4684a45b0",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "anycubicphotonm3plus",
+      "display_name": "AnyCubic Photon M3 Plus",
+      "brand": "AnyCubic",
+      "aliases": [
+        "AnyCubic Photon M3 Plus",
+        "AnyCubicPhotonM3Plus",
+        "Photon M3 Plus"
+      ],
+      "asset": "anycubicphotonm3plus.png",
+      "source_group": "MachineConfig",
+      "source_basename": "AnyCubicPhotonM3Plus.png",
+      "source_sha256": "94c80c43e98d260e63958c4ecd656bf5de8cbe721f4b8f175a46de1a728b591c",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "anycubicphotonm3premium",
+      "display_name": "AnyCubic Photon M3 Premium",
+      "brand": "AnyCubic",
+      "aliases": [
+        "AnyCubic Photon M3 Premium",
+        "AnyCubicPhotonM3Premium",
+        "Photon M3 Premium"
+      ],
+      "asset": "anycubicphotonm3premium.png",
+      "source_group": "MachineConfig",
+      "source_basename": "AnyCubicPhotonM3Premium.png",
+      "source_sha256": "f862835957d1e19c23fed201fe63c69a4456822b38c3c53e93c5faa6a7faa457",
+      "source_size": [
+        2053,
+        2053
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "anycubicphotonmono",
+      "display_name": "AnyCubic Photon Mono",
+      "brand": "AnyCubic",
+      "aliases": [
+        "AnyCubic Photon Mono",
+        "AnyCubicPhotonMono",
+        "Photon Mono"
+      ],
+      "asset": "anycubicphotonmono.png",
+      "source_group": "MachineConfig",
+      "source_basename": "AnyCubicPhotonMono.png",
+      "source_sha256": "d23a434f8e9260cd3d4c55acbc5fce75c9ff7a6b654bb7bf98f5c546087efba6",
+      "source_size": [
+        1000,
+        1000
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "anycubicphotonmono2",
+      "display_name": "AnyCubic Photon Mono 2",
+      "brand": "AnyCubic",
+      "aliases": [
+        "AnyCubic Photon Mono 2",
+        "AnyCubicPhotonMono2",
+        "Photon Mono 2"
+      ],
+      "asset": "anycubicphotonmono2.png",
+      "source_group": "MachineConfig",
+      "source_basename": "AnyCubicPhotonMono2.png",
+      "source_sha256": "93f2e126c81ea0612f617d2ec72022c71627c09538fede3e727403d478645bf6",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "anycubicphotonmono4",
+      "display_name": "AnyCubic Photon Mono 4",
+      "brand": "AnyCubic",
+      "aliases": [
+        "AnyCubic Photon Mono 4",
+        "AnycubicPhotonMono4",
+        "Photon Mono 4"
+      ],
+      "asset": "anycubicphotonmono4.png",
+      "source_group": "MachineConfig",
+      "source_basename": "AnycubicPhotonMono4.png",
+      "source_sha256": "9528447d32024fd000ee3233848b199c78301b4670518437a6ae9478be9fdf7a",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "anycubicphotonmono4k",
+      "display_name": "AnyCubic Photon Mono 4K",
+      "brand": "AnyCubic",
+      "aliases": [
+        "AnyCubic Photon Mono 4K",
+        "AnyCubicPhotonMono4K",
+        "Photon Mono 4K"
+      ],
+      "asset": "anycubicphotonmono4k.png",
+      "source_group": "MachineConfig",
+      "source_basename": "AnyCubicPhotonMono4K.png",
+      "source_sha256": "e9725127115c225d7d04072ecfc081f469081fd6bdeab719dd8fd33c25a19ac4",
+      "source_size": [
+        1000,
+        1000
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "anycubicphotonmono4ultra",
+      "display_name": "AnyCubic Photon Mono 4 Ultra",
+      "brand": "AnyCubic",
+      "aliases": [
+        "AnyCubic Photon Mono 4 Ultra",
+        "AnycubicPhotonMono4Ultra",
+        "Photon Mono 4 Ultra"
+      ],
+      "asset": "anycubicphotonmono4ultra.png",
+      "source_group": "MachineConfig",
+      "source_basename": "AnycubicPhotonMono4Ultra.png",
+      "source_sha256": "9d06a281c24f2df920a3347af28453761ecff0fe7c8ec81e72a5e01822b22022",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "anycubicphotonmonom5",
+      "display_name": "AnyCubic Photon Mono M5",
+      "brand": "AnyCubic",
+      "aliases": [
+        "AnyCubic Photon Mono M5",
+        "AnyCubicPhotonMonoM5",
+        "Photon Mono M5"
+      ],
+      "asset": "anycubicphotonmonom5.png",
+      "source_group": "MachineConfig",
+      "source_basename": "AnyCubicPhotonMonoM5.png",
+      "source_sha256": "b53f4158cfc89dd869ab6f2b099b308a4493834b333469bd7acefd8238656034",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "anycubicphotonmonom5s",
+      "display_name": "AnyCubic Photon Mono M5s",
+      "brand": "AnyCubic",
+      "aliases": [
+        "AnyCubic Photon Mono M5s",
+        "AnyCubicPhotonMonoM5s",
+        "Photon Mono M5s"
+      ],
+      "asset": "anycubicphotonmonom5s.png",
+      "source_group": "MachineConfig",
+      "source_basename": "AnyCubicPhotonMonoM5s.png",
+      "source_sha256": "f489786509cbb6123fdf0075bb57a252e08b338c0b28fd16d5bd9ee55b056638",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "anycubicphotonmonom5spro",
+      "display_name": "AnyCubic Photon Mono M5s Pro",
+      "brand": "AnyCubic",
+      "aliases": [
+        "AnyCubic Photon Mono M5s Pro",
+        "AnyCubicPhotonMonoM5sPro",
+        "Photon Mono M5s Pro"
+      ],
+      "asset": "anycubicphotonmonom5spro.png",
+      "source_group": "MachineConfig",
+      "source_basename": "AnyCubicPhotonMonoM5sPro.png",
+      "source_sha256": "ce5cf3f4c1a80e57edf16aeb5c13f66b3bc7a2a5591e2b6e98c580329003dd0c",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "anycubicphotonmonom7",
+      "display_name": "AnyCubic Photon Mono M7",
+      "brand": "AnyCubic",
+      "aliases": [
+        "AnyCubic Photon Mono M7",
+        "AnycubicPhotonMonoM7",
+        "Photon Mono M7"
+      ],
+      "asset": "anycubicphotonmonom7.png",
+      "source_group": "MachineConfig",
+      "source_basename": "AnycubicPhotonMonoM7.png",
+      "source_sha256": "b57d5ac43f542ce1e1fae959351b98129248a47b5dd0964c0a82bfa917f9e088",
+      "source_size": [
+        3350,
+        2717
+      ],
+      "asset_size": [
+        320,
+        260
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "anycubicphotonmonom7max",
+      "display_name": "AnyCubic Photon Mono M7 Max",
+      "brand": "AnyCubic",
+      "aliases": [
+        "AnyCubic Photon Mono M7 Max",
+        "AnycubicPhotonMonoM7Max",
+        "Photon Mono M7 Max"
+      ],
+      "asset": "anycubicphotonmonom7max.png",
+      "source_group": "MachineConfig",
+      "source_basename": "AnycubicPhotonMonoM7Max.png",
+      "source_sha256": "decafcc362866454cb4f4cef85386cec69cf45ed7fa484674c04849a990948c9",
+      "source_size": [
+        3131,
+        2717
+      ],
+      "asset_size": [
+        320,
+        278
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "anycubicphotonmonom7pro",
+      "display_name": "AnyCubic Photon Mono M7 Pro",
+      "brand": "AnyCubic",
+      "aliases": [
+        "AnyCubic Photon Mono M7 Pro",
+        "AnycubicPhotonMonoM7Pro",
+        "Photon Mono M7 Pro"
+      ],
+      "asset": "anycubicphotonmonom7pro.png",
+      "source_group": "MachineConfig",
+      "source_basename": "AnycubicPhotonMonoM7Pro.png",
+      "source_sha256": "59df330469cd536f65962d8e098109c57d1717407aad5838c6eaf5a222f7301c",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "anycubicphotonmonose",
+      "display_name": "AnyCubic Photon Mono SE",
+      "brand": "AnyCubic",
+      "aliases": [
+        "AnyCubic Photon Mono SE",
+        "AnyCubicPhotonMonoSE",
+        "Photon Mono SE"
+      ],
+      "asset": "anycubicphotonmonose.png",
+      "source_group": "MachineConfig",
+      "source_basename": "AnyCubicPhotonMonoSE.png",
+      "source_sha256": "a136363330996255ef6f8db112c23fb2f96190d021f2da4699d9941ff73e51d2",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "anycubicphotonmonox",
+      "display_name": "AnyCubic Photon Mono X",
+      "brand": "AnyCubic",
+      "aliases": [
+        "AnyCubic Photon Mono X",
+        "AnyCubicPhotonMonoX",
+        "Photon Mono X"
+      ],
+      "asset": "anycubicphotonmonox.png",
+      "source_group": "MachineConfig",
+      "source_basename": "AnyCubicPhotonMonoX.png",
+      "source_sha256": "35b5eedbd8769b449b9a182fe2f721a9402b6006e92d024fece24e0fea2e8afa",
+      "source_size": [
+        1000,
+        1000
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "anycubicphotonmonox2",
+      "display_name": "AnyCubic Photon Mono X2",
+      "brand": "AnyCubic",
+      "aliases": [
+        "AnyCubic Photon Mono X2",
+        "AnyCubicPhotonMonoX2",
+        "Photon Mono X2"
+      ],
+      "asset": "anycubicphotonmonox2.png",
+      "source_group": "MachineConfig",
+      "source_basename": "AnyCubicPhotonMonoX2.png",
+      "source_sha256": "318c7db4d09c874f0a6e01d3df677f4e5daf09f66ca61ab9189aa2903ee75295",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "anycubicphotonmonox6k",
+      "display_name": "AnyCubic Photon Mono X 6K",
+      "brand": "AnyCubic",
+      "aliases": [
+        "AnyCubic Photon Mono X 6K",
+        "AnyCubicPhotonMonoX6K",
+        "Photon Mono X 6K"
+      ],
+      "asset": "anycubicphotonmonox6k.png",
+      "source_group": "MachineConfig",
+      "source_basename": "AnyCubicPhotonMonoX6K.png",
+      "source_sha256": "4a535e34300832b45c0a421917cdfeb9000f2b229ca881d5c666cbcc0401b62b",
+      "source_size": [
+        1000,
+        1000
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "anycubicphotonmonox6ks",
+      "display_name": "AnyCubic Photon Mono X 6Ks",
+      "brand": "AnyCubic",
+      "aliases": [
+        "AnyCubic Photon Mono X 6Ks",
+        "AnyCubicPhotonMonoX6Ks",
+        "Photon Mono X 6Ks"
+      ],
+      "asset": "anycubicphotonmonox6ks.png",
+      "source_group": "MachineConfig",
+      "source_basename": "AnyCubicPhotonMonoX6Ks.png",
+      "source_sha256": "f9f284608b4cb3e130e27b4b995242c9e2895c234e5af7d66c4c6d9038f191ef",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "anycubicphotonp1",
+      "display_name": "AnyCubic Photon P1",
+      "brand": "AnyCubic",
+      "aliases": [
+        "AnyCubic Photon P1",
+        "AnycubicPhotonP1",
+        "Photon P1"
+      ],
+      "asset": "anycubicphotonp1.png",
+      "source_group": "MachineConfig",
+      "source_basename": "AnycubicPhotonP1.png",
+      "source_sha256": "fe9d3e8fe9f1885db37860c4dd751b290ef983fbfb279d4f8ee42bac198e73d3",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "anycubicphotons",
+      "display_name": "AnyCubic Photon S",
+      "brand": "AnyCubic",
+      "aliases": [
+        "AnyCubic Photon S",
+        "AnyCubicPhotonS",
+        "Photon S"
+      ],
+      "asset": "anycubicphotons.png",
+      "source_group": "MachineConfig",
+      "source_basename": "AnyCubicPhotonS.png",
+      "source_sha256": "a9844b93cbd21085df1ebd535d7f15d7a8eec6c74cb9fb02974adae09157198a",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "anycubicphotonsq",
+      "display_name": "AnyCubic Photon SQ",
+      "brand": "AnyCubic",
+      "aliases": [
+        "AnyCubic Photon SQ",
+        "AnyCubicPhotonSQ",
+        "Photon SQ"
+      ],
+      "asset": "anycubicphotonsq.png",
+      "source_group": "MachineConfig",
+      "source_basename": "AnyCubicPhotonSQ.png",
+      "source_sha256": "d60d24be77cc87999eac45349ed2aba6a866c9bd2f91fb63bc7a7d0095848e3f",
+      "source_size": [
+        1000,
+        1000
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "anycubicphotonultra",
+      "display_name": "AnyCubic Photon Ultra",
+      "brand": "AnyCubic",
+      "aliases": [
+        "AnyCubic Photon Ultra",
+        "AnyCubicPhotonUltra",
+        "Photon Ultra"
+      ],
+      "asset": "anycubicphotonultra.png",
+      "source_group": "MachineConfig",
+      "source_basename": "AnyCubicPhotonUltra.png",
+      "source_sha256": "89dc459b08925a6f69093abeb9ab8cab6a42167bf10e6eb83556b13bb1df6989",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "anycubicphotonx",
+      "display_name": "AnyCubic Photon X",
+      "brand": "AnyCubic",
+      "aliases": [
+        "AnyCubic Photon X",
+        "AnyCubicPhotonX",
+        "Photon X"
+      ],
+      "asset": "anycubicphotonx.png",
+      "source_group": "MachineConfig",
+      "source_basename": "AnyCubicPhotonX.png",
+      "source_sha256": "a9844b93cbd21085df1ebd535d7f15d7a8eec6c74cb9fb02974adae09157198a",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "anycubicphotonzero",
+      "display_name": "AnyCubic Photon Zero",
+      "brand": "AnyCubic",
+      "aliases": [
+        "AnyCubic Photon Zero",
+        "AnyCubicPhotonZero",
+        "Photon Zero"
+      ],
+      "asset": "anycubicphotonzero.png",
+      "source_group": "MachineConfig",
+      "source_basename": "AnyCubicPhotonZero.png",
+      "source_sha256": "30b5aae9ebe33a348db32db282cfc1b8599d2a09a4a58bbc3b264b3253d22777",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "apexmakerx1",
+      "display_name": "ApexMaker X1",
+      "brand": "ApexMaker",
+      "aliases": [
+        "ApexMaker X1",
+        "X1"
+      ],
+      "asset": "apexmakerx1.png",
+      "source_group": "MachineConfig",
+      "source_basename": "X1.png",
+      "source_sha256": "765c28e24406f7deceed6f9ceb1442abe2ce14676bcdf991dd5f255b743c350b",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "carimadm400",
+      "display_name": "Carima DM400",
+      "brand": "Carima",
+      "aliases": [
+        "Carima DM400",
+        "CarimaDM400",
+        "DM400"
+      ],
+      "asset": "carimadm400.png",
+      "source_group": "MachineConfig",
+      "source_basename": "CarimaDM400.png",
+      "source_sha256": "ef707cc879b904f84e575eccb1765dafa5c57144f2a9a97f921409a292217ed8",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "carimaimc110",
+      "display_name": "Carima IMC-110",
+      "brand": "Carima",
+      "aliases": [
+        "Carima IMC-110",
+        "CarimaIMC110",
+        "IMC-110"
+      ],
+      "asset": "carimaimc110.png",
+      "source_group": "MachineConfig",
+      "source_basename": "CarimaIMC110.png",
+      "source_sha256": "97880e5558ec2a44c33fb44f781b2ee13baca3733628662719db93348f34f7d9",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "carimaimc57",
+      "display_name": "Carima IMC-57",
+      "brand": "Carima",
+      "aliases": [
+        "Carima IMC-57",
+        "CarimaIMC57",
+        "IMC-57"
+      ],
+      "asset": "carimaimc57.png",
+      "source_group": "MachineConfig",
+      "source_basename": "CarimaIMC57.png",
+      "source_sha256": "97880e5558ec2a44c33fb44f781b2ee13baca3733628662719db93348f34f7d9",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "carimaimc76",
+      "display_name": "Carima IMC-76",
+      "brand": "Carima",
+      "aliases": [
+        "Carima IMC-76",
+        "CarimaIMC76",
+        "IMC-76"
+      ],
+      "asset": "carimaimc76.png",
+      "source_group": "MachineConfig",
+      "source_basename": "CarimaIMC76.png",
+      "source_sha256": "97880e5558ec2a44c33fb44f781b2ee13baca3733628662719db93348f34f7d9",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "carimaimc96",
+      "display_name": "Carima IMC-96",
+      "brand": "Carima",
+      "aliases": [
+        "Carima IMC-96",
+        "CarimaIMC96",
+        "IMC-96"
+      ],
+      "asset": "carimaimc96.png",
+      "source_group": "MachineConfig",
+      "source_basename": "CarimaIMC96.png",
+      "source_sha256": "97880e5558ec2a44c33fb44f781b2ee13baca3733628662719db93348f34f7d9",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "carimaimd110",
+      "display_name": "Carima IMD-110",
+      "brand": "Carima",
+      "aliases": [
+        "Carima IMD-110",
+        "CarimaIMD110",
+        "IMD-110"
+      ],
+      "asset": "carimaimd110.png",
+      "source_group": "MachineConfig",
+      "source_basename": "CarimaIMD110.png",
+      "source_sha256": "d7f9b1e8e5764d8f2e625d40728fd4fe1ed88184a503ebbb5a74fe7e20eae4ac",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "carimaimd124",
+      "display_name": "Carima IMD-124",
+      "brand": "Carima",
+      "aliases": [
+        "Carima IMD-124",
+        "CarimaIMD124",
+        "IMD-124"
+      ],
+      "asset": "carimaimd124.png",
+      "source_group": "MachineConfig",
+      "source_basename": "CarimaIMD124.png",
+      "source_sha256": "d7f9b1e8e5764d8f2e625d40728fd4fe1ed88184a503ebbb5a74fe7e20eae4ac",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "carimaimd57",
+      "display_name": "Carima IMD-57",
+      "brand": "Carima",
+      "aliases": [
+        "Carima IMD-57",
+        "CarimaIMD57",
+        "IMD-57"
+      ],
+      "asset": "carimaimd57.png",
+      "source_group": "MachineConfig",
+      "source_basename": "CarimaIMD57.png",
+      "source_sha256": "d7f9b1e8e5764d8f2e625d40728fd4fe1ed88184a503ebbb5a74fe7e20eae4ac",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "carimaimd76",
+      "display_name": "Carima IMD-76",
+      "brand": "Carima",
+      "aliases": [
+        "Carima IMD-76",
+        "CarimaIMD76",
+        "IMD-76"
+      ],
+      "asset": "carimaimd76.png",
+      "source_group": "MachineConfig",
+      "source_basename": "CarimaIMD76.png",
+      "source_sha256": "d7f9b1e8e5764d8f2e625d40728fd4fe1ed88184a503ebbb5a74fe7e20eae4ac",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "carimaimd96",
+      "display_name": "Carima IMD-96",
+      "brand": "Carima",
+      "aliases": [
+        "Carima IMD-96",
+        "CarimaIMD96",
+        "IMD-96"
+      ],
+      "asset": "carimaimd96.png",
+      "source_group": "MachineConfig",
+      "source_basename": "CarimaIMD96.png",
+      "source_sha256": "d7f9b1e8e5764d8f2e625d40728fd4fe1ed88184a503ebbb5a74fe7e20eae4ac",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "carimaiml",
+      "display_name": "Carima IML",
+      "brand": "Carima",
+      "aliases": [
+        "Carima IML",
+        "CarimaIML",
+        "IML"
+      ],
+      "asset": "carimaiml.png",
+      "source_group": "MachineConfig",
+      "source_basename": "CarimaIML.png",
+      "source_sha256": "9ee2dcd59996ed400df8032791d80d2c352dfdc992cb8cfc48c6ab59368b4d8d",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "carimalm1",
+      "display_name": "Carima LM1",
+      "brand": "Carima",
+      "aliases": [
+        "Carima LM1",
+        "CarimaLM1",
+        "LM1"
+      ],
+      "asset": "carimalm1.png",
+      "source_group": "MachineConfig",
+      "source_basename": "CarimaLM1.png",
+      "source_sha256": "e218fa45b32a8e426d9ff195c6355ec05cbb76d8d0f9fea42781aa352c7bc40d",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "carimax1",
+      "display_name": "Carima X1",
+      "brand": "Carima",
+      "aliases": [
+        "Carima X1",
+        "CarimaX1",
+        "X1"
+      ],
+      "asset": "carimax1.png",
+      "source_group": "MachineConfig",
+      "source_basename": "CarimaX1.png",
+      "source_sha256": "541c880cc04cf7a7b732ba023715132a14af3fe157d0b3c9a1973db11629c76d",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "crealityhalotlite",
+      "display_name": "CREALITY HALOT-LITE",
+      "brand": "CREALITY",
+      "aliases": [
+        "CREALITY HALOT-LITE",
+        "HALOT-LITE",
+        "HALOTLITE"
+      ],
+      "asset": "crealityhalotlite.png",
+      "source_group": "MachineConfig",
+      "source_basename": "HALOTLITE.png",
+      "source_sha256": "9aa72fea40e9836b5adeabc1ddd55069df271cd9be61fbcb0ade4380b6b58f1f",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "crealityhalotmage",
+      "display_name": "CREALITY HALOT-MAGE",
+      "brand": "CREALITY",
+      "aliases": [
+        "CREALITY HALOT-MAGE",
+        "HALOT-MAGE",
+        "HALOTMAGE"
+      ],
+      "asset": "crealityhalotmage.png",
+      "source_group": "MachineConfig",
+      "source_basename": "HALOTMAGE.png",
+      "source_sha256": "38d54d6cf5ec38d96fc56742baf28ecea7b7e559c9338a3a11fe5bdd8cc429e7",
+      "source_size": [
+        1024,
+        1021
+      ],
+      "asset_size": [
+        320,
+        319
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "crealityhalotmagepro",
+      "display_name": "CREALITY HALOT-MAGE PRO",
+      "brand": "CREALITY",
+      "aliases": [
+        "CREALITY HALOT-MAGE PRO",
+        "HALOT-MAGE PRO",
+        "HALOTMAGEPRO"
+      ],
+      "asset": "crealityhalotmagepro.png",
+      "source_group": "MachineConfig",
+      "source_basename": "HALOTMAGEPRO.png",
+      "source_sha256": "0eb301d032a5793c281edf9badfdafe638a55fc62ea2daa44b91dbc2d7b8454a",
+      "source_size": [
+        1027,
+        1021
+      ],
+      "asset_size": [
+        320,
+        318
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "crealityhalotmages",
+      "display_name": "CREALITY HALOT-MAGE S",
+      "brand": "CREALITY",
+      "aliases": [
+        "CREALITY HALOT-MAGE S",
+        "HALOT-MAGE S",
+        "HALOTMAGES"
+      ],
+      "asset": "crealityhalotmages.png",
+      "source_group": "MachineConfig",
+      "source_basename": "HALOTMAGES.png",
+      "source_sha256": "a302b398934a62ebd3cda9cfd22d6281c39e5d066fdd14c2c72c0ec340e6751d",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "crealityhalotone",
+      "display_name": "CREALITY HALOT-ONE",
+      "brand": "CREALITY",
+      "aliases": [
+        "CREALITY HALOT-ONE",
+        "HALOT-ONE",
+        "HALOTONE"
+      ],
+      "asset": "crealityhalotone.png",
+      "source_group": "MachineConfig",
+      "source_basename": "HALOTONE.png",
+      "source_sha256": "231357119cd0d32d8d32ff1e38bbc7892b808b8769a15c91b7d82e0881300a3e",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "crealityhalotoneplus",
+      "display_name": "CREALITY HALOT-ONE PLUS",
+      "brand": "CREALITY",
+      "aliases": [
+        "CREALITY HALOT-ONE PLUS",
+        "HALOT-ONE PLUS",
+        "HALOTONEPLUS"
+      ],
+      "asset": "crealityhalotoneplus.png",
+      "source_group": "MachineConfig",
+      "source_basename": "HALOTONEPLUS.png",
+      "source_sha256": "698aab265bbfeb9e94cc2b9e2fb720a0a4811aafab5e32bfbe19431803fa6a69",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "crealityhalotonepro",
+      "display_name": "CREALITY HALOT-ONE PRO",
+      "brand": "CREALITY",
+      "aliases": [
+        "CREALITY HALOT-ONE PRO",
+        "HALOT-ONE PRO",
+        "HALOTONEPRO"
+      ],
+      "asset": "crealityhalotonepro.png",
+      "source_group": "MachineConfig",
+      "source_basename": "HALOTONEPRO.png",
+      "source_sha256": "76569452d1cee00ec4155017aa019cc6a6743edc2891d1614a78ec5ca76784fd",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "crealityhalotplay",
+      "display_name": "CREALITY HALOT-PLAY",
+      "brand": "CREALITY",
+      "aliases": [
+        "CREALITY HALOT-PLAY",
+        "HALOT-PLAY",
+        "HALOTPLAY"
+      ],
+      "asset": "crealityhalotplay.png",
+      "source_group": "MachineConfig",
+      "source_basename": "HALOTPLAY.png",
+      "source_sha256": "e7a1bfb619c374d6a1bf2b71f14042a7b0031f69749fe4fe7a1487fbe8789fed",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "crealityhalotr6",
+      "display_name": "CREALITY HALOT R6",
+      "brand": "CREALITY",
+      "aliases": [
+        "CREALITY HALOT R6",
+        "HALOT R6",
+        "HALOTR6"
+      ],
+      "asset": "crealityhalotr6.png",
+      "source_group": "MachineConfig",
+      "source_basename": "HALOTR6.png",
+      "source_sha256": "e6dbd40061525d62b96e1552d441b7c5f7f268068f370f8c40d1a212a25b2c20",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "crealityhalotray",
+      "display_name": "CREALITY HALOT-RAY",
+      "brand": "CREALITY",
+      "aliases": [
+        "CREALITY HALOT-RAY",
+        "HALOT-RAY",
+        "HALOTRAY"
+      ],
+      "asset": "crealityhalotray.png",
+      "source_group": "MachineConfig",
+      "source_basename": "HALOTRAY.png",
+      "source_sha256": "d46b4ada4e688138215fd52707f4532b5382a50bf08a2714d383fd323102c28e",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "crealityhalotsky2025",
+      "display_name": "CREALITY HALOT SKY 2025",
+      "brand": "CREALITY",
+      "aliases": [
+        "CREALITY HALOT SKY 2025",
+        "HALOT SKY 2025",
+        "HALOTSKY2025"
+      ],
+      "asset": "crealityhalotsky2025.png",
+      "source_group": "MachineConfig",
+      "source_basename": "HALOTSKY2025.png",
+      "source_sha256": "7dd7d99aad5da11dece9829a3818e27f2bbed8b9b23711c976063c7a629f3747",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "crealityhalotx1",
+      "display_name": "CREALITY HALOT X1",
+      "brand": "CREALITY",
+      "aliases": [
+        "CREALITY HALOT X1",
+        "HALOT X1",
+        "HALOTX1"
+      ],
+      "asset": "crealityhalotx1.png",
+      "source_group": "MachineConfig",
+      "source_basename": "HALOTX1.png",
+      "source_sha256": "d8292a4a6f74d9ba869aadf49dfaca6495dedab90d9d5d939840ca300c62fe4e",
+      "source_size": [
+        800,
+        800
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "crealityld002h",
+      "display_name": "CREALITY LD-002H",
+      "brand": "CREALITY",
+      "aliases": [
+        "CREALITY LD-002H",
+        "CREALITYLD002H",
+        "LD-002H"
+      ],
+      "asset": "crealityld002h.png",
+      "source_group": "MachineConfig",
+      "source_basename": "CREALITYLD002H.png",
+      "source_sha256": "d0eb3a772d0267cdb6eaec0e14c62e6ffba0685ad3389a0000f7eb2e55e4e69b",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "crealityld002r",
+      "display_name": "CREALITY LD-002R",
+      "brand": "CREALITY",
+      "aliases": [
+        "CREALITY LD-002R",
+        "CREALITYLD002R",
+        "LD-002R"
+      ],
+      "asset": "crealityld002r.png",
+      "source_group": "MachineConfig",
+      "source_basename": "CREALITYLD002R.png",
+      "source_sha256": "88bc8589108c0dbedf056dfe7b5ba5120d38bfe19af455113f0713193172be76",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "crealityld006",
+      "display_name": "CREALITY LD-006",
+      "brand": "CREALITY",
+      "aliases": [
+        "CREALITY LD-006",
+        "CREALITYLD006",
+        "LD-006"
+      ],
+      "asset": "crealityld006.png",
+      "source_group": "MachineConfig",
+      "source_basename": "CREALITYLD006.png",
+      "source_sha256": "709301d724a98fd69f9f6f5aaf407e711be1b168ddfbb9981e0f43030f2fdaa7",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "elegoojupiter",
+      "display_name": "ELEGOO JUPITER",
+      "brand": "ELEGOO",
+      "aliases": [
+        "ELEGOO JUPITER",
+        "ELEGOOJUPITER"
+      ],
+      "asset": "elegoojupiter.png",
+      "source_group": "MachineConfig",
+      "source_basename": "ELEGOOJUPITER.png",
+      "source_sha256": "cec396f61f1a71083608939b3f21a4a42d01d1c05526be78ea77461e4ec35657",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "elegoojupiter2",
+      "display_name": "ELEGOO Jupiter 2",
+      "brand": "ELEGOO",
+      "aliases": [
+        "ELEGOO Jupiter 2",
+        "ELEGOOJupiter2",
+        "Jupiter 2"
+      ],
+      "asset": "elegoojupiter2.png",
+      "source_group": "MachineConfig",
+      "source_basename": "ELEGOOJupiter2.png",
+      "source_sha256": "be4b77bf48048c6e188601eea3b4f43532db5a1d909ceb8cba5b26336b62d2f1",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "elegoojupiterse",
+      "display_name": "ELEGOO JUPITER SE",
+      "brand": "ELEGOO",
+      "aliases": [
+        "ELEGOO JUPITER SE",
+        "ELEGOOJupiterSe",
+        "JUPITER SE"
+      ],
+      "asset": "elegoojupiterse.png",
+      "source_group": "MachineConfig",
+      "source_basename": "ELEGOOJupiterSe.png",
+      "source_sha256": "e199e999f55696b9bf3483845868bac25a762db30a8e93063d26354fb9e94d07",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "elegoomars",
+      "display_name": "ELEGOO MARS",
+      "brand": "ELEGOO",
+      "aliases": [
+        "ELEGOO MARS",
+        "ELEGOOMARS"
+      ],
+      "asset": "elegoomars.png",
+      "source_group": "MachineConfig",
+      "source_basename": "ELEGOOMARS.png",
+      "source_sha256": "d5f66b5e3e16c25a5f6d717e0f77cf9e9a670e919f948d3bec59a575e24a62c9",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "elegoomars2",
+      "display_name": "ELEGOO MARS 2",
+      "brand": "ELEGOO",
+      "aliases": [
+        "ELEGOO MARS 2",
+        "ELEGOOMARS2",
+        "MARS 2"
+      ],
+      "asset": "elegoomars2.png",
+      "source_group": "MachineConfig",
+      "source_basename": "ELEGOOMARS2.png",
+      "source_sha256": "22adabd806471121460a14e78c9c78597eb81b6a7a7c5a25b5b90d21a09ce03b",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "elegoomars2pro",
+      "display_name": "ELEGOO MARS 2 PRO",
+      "brand": "ELEGOO",
+      "aliases": [
+        "ELEGOO MARS 2 PRO",
+        "ELEGOOMARS2PRO",
+        "MARS 2 PRO"
+      ],
+      "asset": "elegoomars2pro.png",
+      "source_group": "MachineConfig",
+      "source_basename": "ELEGOOMARS2PRO.png",
+      "source_sha256": "fe43ff8ba7d6a71d23b89df5af79972fdd27e5b69ed7c21d77d55f2c85430ffd",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "elegoomars3",
+      "display_name": "ELEGOO MARS 3",
+      "brand": "ELEGOO",
+      "aliases": [
+        "ELEGOO MARS 3",
+        "ELEGOOMARS3",
+        "MARS 3"
+      ],
+      "asset": "elegoomars3.png",
+      "source_group": "MachineConfig",
+      "source_basename": "ELEGOOMARS3.png",
+      "source_sha256": "c2cebb6d4e41a96a79ca74e8e752ffbab276232ece530200115e300354400068",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "elegoomars3pro",
+      "display_name": "ELEGOO MARS 3 PRO",
+      "brand": "ELEGOO",
+      "aliases": [
+        "ELEGOO MARS 3 PRO",
+        "ELEGOOMARS3PRO",
+        "MARS 3 PRO"
+      ],
+      "asset": "elegoomars3pro.png",
+      "source_group": "MachineConfig",
+      "source_basename": "ELEGOOMARS3PRO.png",
+      "source_sha256": "10d5994d172130f829fe027713ab6f46c071ef481155d51ab66b16ce56d79b13",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "elegoomars4",
+      "display_name": "ELEGOO MARS 4",
+      "brand": "ELEGOO",
+      "aliases": [
+        "ELEGOO MARS 4",
+        "ELEGOOMARS4",
+        "MARS 4"
+      ],
+      "asset": "elegoomars4.png",
+      "source_group": "MachineConfig",
+      "source_basename": "ELEGOOMARS4.png",
+      "source_sha256": "c876f2c2a0808294d0fdf7415f62e409408972d0101741fef24b32f4d2cef026",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "elegoomars4dlp",
+      "display_name": "ELEGOO MARS 4 DLP",
+      "brand": "ELEGOO",
+      "aliases": [
+        "ELEGOO MARS 4 DLP",
+        "ELEGOOMARS4DLP",
+        "MARS 4 DLP"
+      ],
+      "asset": "elegoomars4dlp.png",
+      "source_group": "MachineConfig",
+      "source_basename": "ELEGOOMARS4DLP.png",
+      "source_sha256": "b80b864fc94071aebe1343f0e8d332b7c5e7bee30a823df40788180edca865ea",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "elegoomars4max",
+      "display_name": "ELEGOO MARS 4 MAX",
+      "brand": "ELEGOO",
+      "aliases": [
+        "ELEGOO MARS 4 MAX",
+        "ELEGOOMARS4MAX",
+        "MARS 4 MAX"
+      ],
+      "asset": "elegoomars4max.png",
+      "source_group": "MachineConfig",
+      "source_basename": "ELEGOOMARS4MAX.png",
+      "source_sha256": "0fd01e41397e83c5f3af3e5aac1a5cef83dadb7baf0d6c53b6aadbf3b9fb2694",
+      "source_size": [
+        360,
+        360
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "elegoomars4ultra",
+      "display_name": "ELEGOO Mars 4 Ultra",
+      "brand": "ELEGOO",
+      "aliases": [
+        "ELEGOO Mars 4 Ultra",
+        "ELEGOOMars4Ultra",
+        "Mars 4 Ultra"
+      ],
+      "asset": "elegoomars4ultra.png",
+      "source_group": "MachineConfig",
+      "source_basename": "ELEGOOMars4Ultra.png",
+      "source_sha256": "4bec0db6088ab569016e47222fec32cf701642b1cb9fc8f57596d1f26d022430",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "elegoomars5",
+      "display_name": "ELEGOO Mars 5",
+      "brand": "ELEGOO",
+      "aliases": [
+        "ELEGOO Mars 5",
+        "ELEGOOMars5",
+        "Mars 5"
+      ],
+      "asset": "elegoomars5.png",
+      "source_group": "MachineConfig",
+      "source_basename": "ELEGOOMars5.png",
+      "source_sha256": "a160fd5bec101bb215dcd96643024e36cd57d9e1484d9115874c77a790e49bb4",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "elegoomars5ultra",
+      "display_name": "ELEGOO Mars 5 Ultra",
+      "brand": "ELEGOO",
+      "aliases": [
+        "ELEGOO Mars 5 Ultra",
+        "ELEGOOMars5Ultra",
+        "Mars 5 Ultra"
+      ],
+      "asset": "elegoomars5ultra.png",
+      "source_group": "MachineConfig",
+      "source_basename": "ELEGOOMars5Ultra.png",
+      "source_sha256": "0c947c1688c611b7bce6725c5a650ad4397151821d97d70a31aa7946220bf115",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "elegoomarsc",
+      "display_name": "ELEGOO MARS C",
+      "brand": "ELEGOO",
+      "aliases": [
+        "ELEGOO MARS C",
+        "ELEGOOMARSC",
+        "MARS C"
+      ],
+      "asset": "elegoomarsc.png",
+      "source_group": "MachineConfig",
+      "source_basename": "ELEGOOMARSC.png",
+      "source_sha256": "f8a421a8afdaa30aed2898b0ebf6257cbc7686192ddbe3dd13ba3ef29ad50bf1",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "elegoomarspro",
+      "display_name": "ELEGOO MARS PRO",
+      "brand": "ELEGOO",
+      "aliases": [
+        "ELEGOO MARS PRO",
+        "ELEGOOMARSPRO",
+        "MARS PRO"
+      ],
+      "asset": "elegoomarspro.png",
+      "source_group": "MachineConfig",
+      "source_basename": "ELEGOOMARSPRO.png",
+      "source_sha256": "b23f36d659f4d7cd3086b17658b28253db0524637a0441c80262e1100f5b4f5b",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "elegoosaturn",
+      "display_name": "ELEGOO SATURN",
+      "brand": "ELEGOO",
+      "aliases": [
+        "ELEGOO SATURN",
+        "ELEGOOSATURN"
+      ],
+      "asset": "elegoosaturn.png",
+      "source_group": "MachineConfig",
+      "source_basename": "ELEGOOSATURN.png",
+      "source_sha256": "7d6c3a53ec34b7e9a57a09427e4c974193a5850a13965f6c19ee3b0c0299d704",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "elegoosaturn2",
+      "display_name": "ELEGOO SATURN 2",
+      "brand": "ELEGOO",
+      "aliases": [
+        "ELEGOO SATURN 2",
+        "ELEGOOSATURN2",
+        "SATURN 2"
+      ],
+      "asset": "elegoosaturn2.png",
+      "source_group": "MachineConfig",
+      "source_basename": "ELEGOOSATURN2.png",
+      "source_sha256": "7e5d6893e2a93105d8b6104bd5c461be8300c9f5dd67de98a5106e4fb1b80cc9",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "elegoosaturn3",
+      "display_name": "ELEGOO SATURN 3",
+      "brand": "ELEGOO",
+      "aliases": [
+        "ELEGOO SATURN 3",
+        "ELEGOOSATURN3",
+        "SATURN 3"
+      ],
+      "asset": "elegoosaturn3.png",
+      "source_group": "MachineConfig",
+      "source_basename": "ELEGOOSATURN3.png",
+      "source_sha256": "74dfd8717dad704503724bece18b3a8436bf0e5b31f8f354f36038f78a9b8198",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "elegoosaturn3ultra",
+      "display_name": "ELEGOO Saturn 3 Ultra",
+      "brand": "ELEGOO",
+      "aliases": [
+        "ELEGOO Saturn 3 Ultra",
+        "ELEGOOSaturn3Ultra",
+        "Saturn 3 Ultra"
+      ],
+      "asset": "elegoosaturn3ultra.png",
+      "source_group": "MachineConfig",
+      "source_basename": "ELEGOOSaturn3Ultra.png",
+      "source_sha256": "3168a5bb2722c5be6b1bc8890f035eff6032ea5c3589a915ea3d913b73f3cf89",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "elegoosaturn4",
+      "display_name": "ELEGOO SATURN 4",
+      "brand": "ELEGOO",
+      "aliases": [
+        "ELEGOO SATURN 4",
+        "ELEGOOSaturn4",
+        "SATURN 4"
+      ],
+      "asset": "elegoosaturn4.png",
+      "source_group": "MachineConfig",
+      "source_basename": "ELEGOOSaturn4.png",
+      "source_sha256": "f696b5bcc24cac68f6b2e69fc00871a47859e358714f8fb7e365af39bc5ba7a2",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "elegoosaturn4ultra",
+      "display_name": "ELEGOO Saturn 4 Ultra",
+      "brand": "ELEGOO",
+      "aliases": [
+        "ELEGOO Saturn 4 Ultra",
+        "ELEGOOSaturn4Ultra",
+        "Saturn 4 Ultra"
+      ],
+      "asset": "elegoosaturn4ultra.png",
+      "source_group": "MachineConfig",
+      "source_basename": "ELEGOOSaturn4Ultra.png",
+      "source_sha256": "9c69ce68a456eeb8258a1eef8071281e90181640334df86633458e68b5f12b66",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path",
+      "additional_sources": [
+        {
+          "source_group": "assets/images",
+          "source_basename": "Saturn%204%20Ultra.png",
+          "source_sha256": "9c69ce68a456eeb8258a1eef8071281e90181640334df86633458e68b5f12b66"
+        }
+      ]
+    },
+    {
+      "key": "elegoosaturn4ultra16k",
+      "display_name": "ELEGOO Saturn 4 Ultra 16K",
+      "brand": "ELEGOO",
+      "aliases": [
+        "ELEGOO Saturn 4 Ultra 16K",
+        "ELEGOOSaturn4Ultra16K",
+        "Saturn 4 Ultra 16K"
+      ],
+      "asset": "elegoosaturn4ultra16k.png",
+      "source_group": "MachineConfig",
+      "source_basename": "ELEGOOSaturn4Ultra16K.png",
+      "source_sha256": "f7baeb31ca8b254e76ed2ce07daaac41e42c34acf7086e37f3de2cb7ffef3dcd",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "elegoosaturn8k",
+      "display_name": "ELEGOO SATURN 8K",
+      "brand": "ELEGOO",
+      "aliases": [
+        "ELEGOO SATURN 8K",
+        "ELEGOOSATURN8K",
+        "SATURN 8K"
+      ],
+      "asset": "elegoosaturn8k.png",
+      "source_group": "MachineConfig",
+      "source_basename": "ELEGOOSATURN8K.png",
+      "source_sha256": "ccac5c477023446e682c39ac58aaeeafc260e2b498daefadd530315b80aa7313",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "elegoosaturns",
+      "display_name": "ELEGOO SATURN S",
+      "brand": "ELEGOO",
+      "aliases": [
+        "ELEGOO SATURN S",
+        "ELEGOOSATURNS",
+        "SATURN S"
+      ],
+      "asset": "elegoosaturns.png",
+      "source_group": "MachineConfig",
+      "source_basename": "ELEGOOSATURNS.png",
+      "source_sha256": "d844cb7eae4c0889ae796e24f7ce590a4004812092764258696db3e79bb3d274",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "emake3dgalaxy1",
+      "display_name": "EMAKE3D Galaxy 1",
+      "brand": "EMAKE3D",
+      "aliases": [
+        "EMAKE3D Galaxy 1",
+        "Galaxy 1",
+        "Galaxy1"
+      ],
+      "asset": "emake3dgalaxy1.png",
+      "source_group": "MachineConfig",
+      "source_basename": "Galaxy1.png",
+      "source_sha256": "3caecc5093cd0e431117fbde16c2392ffbb33288bd3b33b141a0df996e77e1c4",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "epaxdx10pro5k",
+      "display_name": "EPAX DX10 PRO 5K",
+      "brand": "EPAX",
+      "aliases": [
+        "DX10 PRO 5K",
+        "EPAX DX10 PRO 5K",
+        "EPAXDX10PRO5K"
+      ],
+      "asset": "epaxdx10pro5k.png",
+      "source_group": "MachineConfig",
+      "source_basename": "EPAXDX10PRO5K.png",
+      "source_sha256": "28f78df8b78c00b467577e03a29571ea9a13502bdc728004c9aebe8055c76891",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "epaxdx10pro8k8kw",
+      "display_name": "EPAX DX10 PRO 8K/8KW",
+      "brand": "EPAX",
+      "aliases": [
+        "DX10 PRO 8K/8KW",
+        "EPAX DX10 PRO 8K/8KW",
+        "EPAXDX10PRO8K_8KW"
+      ],
+      "asset": "epaxdx10pro8k8kw.png",
+      "source_group": "MachineConfig",
+      "source_basename": "EPAXDX10PRO8K_8KW.png",
+      "source_sha256": "be3dbe7c85050caff0ed635b9a35479312993a37bea300d4c21c589450ab798b",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "epaxdx1pro",
+      "display_name": "EPAX DX1 PRO",
+      "brand": "EPAX",
+      "aliases": [
+        "DX1 PRO",
+        "EPAX DX1 PRO",
+        "EPAXDX1PRO"
+      ],
+      "asset": "epaxdx1pro.png",
+      "source_group": "MachineConfig",
+      "source_basename": "EPAXDX1PRO.png",
+      "source_sha256": "f45a132a7e013b9ae4b2c4885d730a6a451483afa4cc5ea7ceb56bcef271b6ac",
+      "source_size": [
+        700,
+        700
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "epaxe1014kw",
+      "display_name": "EPAX E10 14KW",
+      "brand": "EPAX",
+      "aliases": [
+        "E10 14KW",
+        "EPAX E10 14KW",
+        "EPAXE1014KW"
+      ],
+      "asset": "epaxe1014kw.png",
+      "source_group": "MachineConfig",
+      "source_basename": "EPAXE1014KW.png",
+      "source_sha256": "431f3e33354c6a13f816acf41de367382125c9524ce9ec32533a6c171deefe92",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "epaxe104k",
+      "display_name": "EPAX E10 4K",
+      "brand": "EPAX",
+      "aliases": [
+        "E10 4K",
+        "EPAX E10 4K",
+        "EPAXE104K"
+      ],
+      "asset": "epaxe104k.png",
+      "source_group": "MachineConfig",
+      "source_basename": "EPAXE104K.png",
+      "source_sha256": "9f4fcbdc385b0ba70a1930fa5f83ce8f6b41a13753a95d1182a6dbbdc192648c",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "epaxe105k",
+      "display_name": "EPAX E10 5K",
+      "brand": "EPAX",
+      "aliases": [
+        "E10 5K",
+        "EPAX E10 5K",
+        "EPAXE105K"
+      ],
+      "asset": "epaxe105k.png",
+      "source_group": "MachineConfig",
+      "source_basename": "EPAXE105K.png",
+      "source_sha256": "1a550a6caf420e5fdc6d6287f03ad0081a1210ef34d5075aeedf17a5123ac790",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "epaxe108k",
+      "display_name": "EPAX E10 8K",
+      "brand": "EPAX",
+      "aliases": [
+        "E10 8K",
+        "EPAX E10 8K",
+        "EPAXE108K"
+      ],
+      "asset": "epaxe108k.png",
+      "source_group": "MachineConfig",
+      "source_basename": "EPAXE108K.png",
+      "source_sha256": "9f4fcbdc385b0ba70a1930fa5f83ce8f6b41a13753a95d1182a6dbbdc192648c",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "epaxe6",
+      "display_name": "EPAX E6",
+      "brand": "EPAX",
+      "aliases": [
+        "E6",
+        "EPAX E6",
+        "EPAXE6"
+      ],
+      "asset": "epaxe6.png",
+      "source_group": "MachineConfig",
+      "source_basename": "EPAXE6.png",
+      "source_sha256": "a1f73a4acdb36250465932ccf1ce5adfaa8b73394ddf3d74ca06477485156c27",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "epaxx1",
+      "display_name": "EPAX X1",
+      "brand": "EPAX",
+      "aliases": [
+        "EPAX X1",
+        "EPAXX1",
+        "X1"
+      ],
+      "asset": "epaxx1.png",
+      "source_group": "MachineConfig",
+      "source_basename": "EPAXX1.png",
+      "source_sha256": "1ca7fb2c55b3985ca4d25334c0376d860d26a5178284722d0d6dd2e7cd38509a",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "epaxx1014kw",
+      "display_name": "EPAX X10 14KW",
+      "brand": "EPAX",
+      "aliases": [
+        "EPAX X10 14KW",
+        "EPAXX1014KW",
+        "X10 14KW"
+      ],
+      "asset": "epaxx1014kw.png",
+      "source_group": "MachineConfig",
+      "source_basename": "EPAXX1014KW.png",
+      "source_sha256": "a46ef31073ff5f91856966cb8b7860ae2d09048289dba945d6a2ceac45d2b416",
+      "source_size": [
+        165,
+        180
+      ],
+      "asset_size": [
+        165,
+        180
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "epaxx102kcolor",
+      "display_name": "EPAX X10 2K Color",
+      "brand": "EPAX",
+      "aliases": [
+        "EPAX X10 2K Color",
+        "EPAXX102KColor",
+        "X10 2K Color"
+      ],
+      "asset": "epaxx102kcolor.png",
+      "source_group": "MachineConfig",
+      "source_basename": "EPAXX102KColor.png",
+      "source_sha256": "2ac82335d5c6954c2b3fc84f024f200ba0f47218ef61fb8f1157ed3c842aecb7",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "epaxx104k",
+      "display_name": "EPAX X10 4K",
+      "brand": "EPAX",
+      "aliases": [
+        "EPAX X10 4K",
+        "EPAXX104K",
+        "X10 4K"
+      ],
+      "asset": "epaxx104k.png",
+      "source_group": "MachineConfig",
+      "source_basename": "EPAXX104K.png",
+      "source_sha256": "267f4da1f73754eb32312f0ab3c4992e1f304425a124b8515f1afe3c5aa27d6e",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "epaxx105k",
+      "display_name": "EPAX X10 5K",
+      "brand": "EPAX",
+      "aliases": [
+        "EPAX X10 5K",
+        "EPAXX105K",
+        "X10 5K"
+      ],
+      "asset": "epaxx105k.png",
+      "source_group": "MachineConfig",
+      "source_basename": "EPAXX105K.png",
+      "source_sha256": "14ccbd36d6cd41941dca7f316c5ee7850c7f03b27b0c220f1a3cdbbe5a64a488",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "epaxx108k8kw",
+      "display_name": "EPAX X10 8K/8kW",
+      "brand": "EPAX",
+      "aliases": [
+        "EPAX X10 8K/8kW",
+        "EPAXX108K_8kW",
+        "X10 8K/8kW"
+      ],
+      "asset": "epaxx108k8kw.png",
+      "source_group": "MachineConfig",
+      "source_basename": "EPAXX108K_8kW.png",
+      "source_sha256": "267f4da1f73754eb32312f0ab3c4992e1f304425a124b8515f1afe3c5aa27d6e",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "epaxx1334k",
+      "display_name": "EPAX X133 4K",
+      "brand": "EPAX",
+      "aliases": [
+        "EPAX X133 4K",
+        "EPAXX1334K",
+        "X133 4K"
+      ],
+      "asset": "epaxx1334k.png",
+      "source_group": "MachineConfig",
+      "source_basename": "EPAXX1334K.png",
+      "source_sha256": "8950d072683efa3c5327b266177eadc50a2d3f6d32c7326db0a420224d7a06b0",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "epaxx1336k",
+      "display_name": "EPAX X133 6K",
+      "brand": "EPAX",
+      "aliases": [
+        "EPAX X133 6K",
+        "EPAXX1336K",
+        "X133 6K"
+      ],
+      "asset": "epaxx1336k.png",
+      "source_group": "MachineConfig",
+      "source_basename": "EPAXX1336K.png",
+      "source_sha256": "8950d072683efa3c5327b266177eadc50a2d3f6d32c7326db0a420224d7a06b0",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "epaxx1337k",
+      "display_name": "EPAX X133 7K",
+      "brand": "EPAX",
+      "aliases": [
+        "EPAX X133 7K",
+        "EPAXX1337K",
+        "X133 7K"
+      ],
+      "asset": "epaxx1337k.png",
+      "source_group": "MachineConfig",
+      "source_basename": "EPAXX1337K.png",
+      "source_sha256": "74c06095df20c7cfa6f301a5dbb346197cdb7424ba9ec8f8377689961582a45a",
+      "source_size": [
+        165,
+        180
+      ],
+      "asset_size": [
+        165,
+        180
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "epaxx14k",
+      "display_name": "EPAX X1-4K",
+      "brand": "EPAX",
+      "aliases": [
+        "EPAX X1-4K",
+        "EPAXX14K",
+        "X1-4K"
+      ],
+      "asset": "epaxx14k.png",
+      "source_group": "MachineConfig",
+      "source_basename": "EPAXX14K.png",
+      "source_sha256": "0b4ad65aa5c49b5801af953415bf4737050594929526ca0f95e2a51a1a97bc0b",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "epaxx14ks",
+      "display_name": "EPAX X1-4KS",
+      "brand": "EPAX",
+      "aliases": [
+        "EPAX X1-4KS",
+        "EPAXX14KS",
+        "X1-4KS"
+      ],
+      "asset": "epaxx14ks.png",
+      "source_group": "MachineConfig",
+      "source_basename": "EPAXX14KS.png",
+      "source_sha256": "35207b52aea4e5ce6011e956873164083657c7d0abf4543f1c4bc66bb5a999a3",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "epaxx1564kcolor",
+      "display_name": "EPAX X156 4K Color",
+      "brand": "EPAX",
+      "aliases": [
+        "EPAX X156 4K Color",
+        "EPAXX1564KColor",
+        "X156 4K Color"
+      ],
+      "asset": "epaxx1564kcolor.png",
+      "source_group": "MachineConfig",
+      "source_basename": "EPAXX1564KColor.png",
+      "source_sha256": "b8c4905b53a32bb73c4bd67618adda2a42805f21295783e525931d84cdfdb901",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "epaxx1608k",
+      "display_name": "EPAX X160 8K",
+      "brand": "EPAX",
+      "aliases": [
+        "EPAX X160 8K",
+        "EPAXX1608K",
+        "X160 8K"
+      ],
+      "asset": "epaxx1608k.png",
+      "source_group": "MachineConfig",
+      "source_basename": "EPAXX1608K.png",
+      "source_sha256": "328b27cfee04736558dc7e4dfe67d436932807dcdc251384b67971f12dac1794",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "epaxx1k",
+      "display_name": "EPAX X1K",
+      "brand": "EPAX",
+      "aliases": [
+        "EPAX X1K",
+        "EPAXX1K",
+        "X1K"
+      ],
+      "asset": "epaxx1k.png",
+      "source_group": "MachineConfig",
+      "source_basename": "EPAXX1K.png",
+      "source_sha256": "549dea6dc8c0f59270e1464d9adf2f5e86ab2377a909b4fa25b4e540f94f4924",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "flashforgeexplorermax",
+      "display_name": "Flashforge Explorer Max",
+      "brand": "Flashforge",
+      "aliases": [
+        "Explorer Max",
+        "Flashforge Explorer Max",
+        "FlashforgeExplorerMax"
+      ],
+      "asset": "flashforgeexplorermax.png",
+      "source_group": "MachineConfig",
+      "source_basename": "FlashforgeExplorerMax.png",
+      "source_sha256": "2c88bbcd1216dd3e86dec98b40da655d57f04ee9cc422233c465fd989161de84",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "flashforgefoto60",
+      "display_name": "Flashforge Foto 6.0",
+      "brand": "Flashforge",
+      "aliases": [
+        "Flashforge Foto 6.0",
+        "FlashforgeFoto6.0",
+        "Foto 6.0"
+      ],
+      "asset": "flashforgefoto60.png",
+      "source_group": "MachineConfig",
+      "source_basename": "FlashforgeFoto6.0.png",
+      "source_sha256": "f23527fb584abdc5358c48637bf841d4e614acca911dbe5d017af16fe963ff7f",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "flashforgefoto89",
+      "display_name": "Flashforge Foto 8.9",
+      "brand": "Flashforge",
+      "aliases": [
+        "Flashforge Foto 8.9",
+        "FlashforgeFoto8.9",
+        "Foto 8.9"
+      ],
+      "asset": "flashforgefoto89.png",
+      "source_group": "MachineConfig",
+      "source_basename": "FlashforgeFoto8.9.png",
+      "source_sha256": "d0fa5ffc8c172c49048e82e8509ab1876de0b7ae180c1b21e4c75bc67241bc68",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "hitryrocket1",
+      "display_name": "HITRY Rocket 1",
+      "brand": "HITRY",
+      "aliases": [
+        "HITRY Rocket 1",
+        "HITRYRocket1",
+        "Rocket 1"
+      ],
+      "asset": "hitryrocket1.png",
+      "source_group": "MachineConfig",
+      "source_basename": "HITRYRocket1.png",
+      "source_sha256": "8ef17b0e857392ffae45e486384fc7a9ef3d320bf3579c37a83910b827b49259",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "hitryrocket1pro",
+      "display_name": "HITRY Rocket 1 Pro",
+      "brand": "HITRY",
+      "aliases": [
+        "HITRY Rocket 1 Pro",
+        "HITRYRocket1Pro",
+        "Rocket 1 Pro"
+      ],
+      "asset": "hitryrocket1pro.png",
+      "source_group": "MachineConfig",
+      "source_basename": "HITRYRocket1Pro.png",
+      "source_sha256": "c8ccea276c03ab3b76ca86d700f24f98cbf00c5bce2ec9770629c0b1338d3922",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "jamghesonicmightyrevo16k",
+      "display_name": "JAMGHE Sonic Mighty Revo 16K",
+      "brand": "JAMGHE",
+      "aliases": [
+        "JAMGHE Sonic Mighty Revo 16K",
+        "JAMGHESonicMightyRevo16k",
+        "Sonic Mighty Revo 16K"
+      ],
+      "asset": "jamghesonicmightyrevo16k.png",
+      "source_group": "MachineConfig",
+      "source_basename": "JAMGHESonicMightyRevo16k.png",
+      "source_sha256": "00be0859bdc923cf02ab5dfcd1f13a0ae8e0c3347b36ea20c446b77560b7dde2",
+      "source_size": [
+        1120,
+        1648
+      ],
+      "asset_size": [
+        217,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "longer3dorange10",
+      "display_name": "Longer 3D Orange10",
+      "brand": "Longer 3D",
+      "aliases": [
+        "Longer 3D Orange10",
+        "Longer3DOrange10",
+        "Orange10"
+      ],
+      "asset": "longer3dorange10.png",
+      "source_group": "MachineConfig",
+      "source_basename": "Longer3DOrange10.png",
+      "source_sha256": "75bc59c1f9ccbaf71eda4360945f235ac384fbe33f8b944d2a4864beffd120a8",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "longer3dorange30",
+      "display_name": "Longer 3D Orange30",
+      "brand": "Longer 3D",
+      "aliases": [
+        "Longer 3D Orange30",
+        "Longer3DOrange30",
+        "Orange30"
+      ],
+      "asset": "longer3dorange30.png",
+      "source_group": "MachineConfig",
+      "source_basename": "Longer3DOrange30.png",
+      "source_sha256": "5741f198bbd53f6d264f01c5cb0d07947cf7a7248d191042c1583e11ca90d841",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "longer3dorange4k",
+      "display_name": "Longer 3D Orange4K",
+      "brand": "Longer 3D",
+      "aliases": [
+        "Longer 3D Orange4K",
+        "Longer3DOrange4K",
+        "Orange4K"
+      ],
+      "asset": "longer3dorange4k.png",
+      "source_group": "MachineConfig",
+      "source_basename": "Longer3DOrange4K.png",
+      "source_sha256": "d3f1a06401c95b535f4e2380c4235937a16f56ddd0e4183c69123a86abbc6df2",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "lyncastly01",
+      "display_name": "LYN cast LY-01",
+      "brand": "LYNcase",
+      "aliases": [
+        "LYN cast LY-01",
+        "LYNcastLY01"
+      ],
+      "asset": "lyncastly01.png",
+      "source_group": "MachineConfig",
+      "source_basename": "LYNcastLY01.png",
+      "source_sha256": "43dcbb2b902a8515b7c957aa9748e9aaf704fde3d1ad86e07ad7428b17105891",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "magformsp13",
+      "display_name": "Magforms P13",
+      "brand": "Magforms",
+      "aliases": [
+        "Magforms P13",
+        "MagformsP13",
+        "P13"
+      ],
+      "asset": "magformsp13.png",
+      "source_group": "MachineConfig",
+      "source_basename": "MagformsP13.png",
+      "source_sha256": "434a37911450ecfd916a4d2e40cc3ceb19968e197f0eae2a0280be9b187de132",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "nova3dbene6",
+      "display_name": "NOVA3D Bene6",
+      "brand": "NOVA3D",
+      "aliases": [
+        "Bene6",
+        "NOVA3D Bene6",
+        "NOVA3DBene6"
+      ],
+      "asset": "nova3dbene6.png",
+      "source_group": "MachineConfig",
+      "source_basename": "NOVA3DBene6.png",
+      "source_sha256": "6abc73cac50f3c1e5fad8486f375f4bdbb5efe0f34bea5888e3e940872c02a91",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "nova3dwhale2",
+      "display_name": "NOVA3D Whale2",
+      "brand": "NOVA3D",
+      "aliases": [
+        "NOVA3D Whale2",
+        "NOVA3DWhale2",
+        "Whale2"
+      ],
+      "asset": "nova3dwhale2.png",
+      "source_group": "MachineConfig",
+      "source_basename": "NOVA3DWhale2.png",
+      "source_sha256": "7efb8755a362f217b55826098882f217147dae38462bcdbf67dc1628cd4b650f",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "nova3dwhale2pro",
+      "display_name": "NOVA3D Whale2 Pro",
+      "brand": "NOVA3D",
+      "aliases": [
+        "NOVA3D Whale2 Pro",
+        "NOVA3DWhale2Pro",
+        "Whale2 Pro"
+      ],
+      "asset": "nova3dwhale2pro.png",
+      "source_group": "MachineConfig",
+      "source_basename": "NOVA3DWhale2Pro.png",
+      "source_sha256": "ad8bd562d479978ccc44c774e6253ea0b706ef152389300b5157e9b23fb5c080",
+      "source_size": [
+        1000,
+        1000
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "nova3dwhale3pro",
+      "display_name": "NOVA3D Whale3 Pro",
+      "brand": "NOVA3D",
+      "aliases": [
+        "NOVA3D Whale3 Pro",
+        "NOVA3DWhale3Pro",
+        "Whale3 Pro"
+      ],
+      "asset": "nova3dwhale3pro.png",
+      "source_group": "MachineConfig",
+      "source_basename": "NOVA3DWhale3Pro.png",
+      "source_sha256": "f73bc986b7091635e5d449ca39f4812850977f4da309897c1f7edf0e6cd0025f",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "nova3dwhale3se",
+      "display_name": "NOVA3D Whale3 SE",
+      "brand": "NOVA3D",
+      "aliases": [
+        "NOVA3D Whale3 SE",
+        "NOVA3DWhale3SE",
+        "Whale3 SE"
+      ],
+      "asset": "nova3dwhale3se.png",
+      "source_group": "MachineConfig",
+      "source_basename": "NOVA3DWhale3SE.png",
+      "source_sha256": "ff47d4e1a0eadb0b29ee9bc885c4110bb39dd17dbe623b407beb83e7064dc244",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "nova3dwhale3super14k",
+      "display_name": "Nova3D Whale 3 Super-14k",
+      "brand": "NOVA3D",
+      "aliases": [
+        "Nova3D Whale 3 Super-14k",
+        "Nova3DWhale3Super14k",
+        "Whale 3 Super-14k"
+      ],
+      "asset": "nova3dwhale3super14k.png",
+      "source_group": "MachineConfig",
+      "source_basename": "Nova3DWhale3Super14k.png",
+      "source_sha256": "f57221354bf28f6466cc0fa3c5f7b2e28669d653d06ba51f4bd43065a07c569f",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "nova3dwhale3ultra14k",
+      "display_name": "NOVA3D Whale3 Ultra-14k",
+      "brand": "NOVA3D",
+      "aliases": [
+        "NOVA3D Whale3 Ultra-14k",
+        "NOVA3DWhale3Ultra14k",
+        "Whale3 Ultra-14k"
+      ],
+      "asset": "nova3dwhale3ultra14k.png",
+      "source_group": "MachineConfig",
+      "source_basename": "NOVA3DWhale3Ultra14k.png",
+      "source_sha256": "4970278e26792ab194cc02aab4c85d42074eb816bb0ece2eae448632e21418eb",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "nova3dwhale4",
+      "display_name": "NOVA3D Whale4",
+      "brand": "NOVA3D",
+      "aliases": [
+        "NOVA3D Whale4",
+        "NOVA3DWhale4",
+        "Whale4"
+      ],
+      "asset": "nova3dwhale4.png",
+      "source_group": "MachineConfig",
+      "source_basename": "NOVA3DWhale4.png",
+      "source_sha256": "0bda678e54db84b348a44486a497149b05d3a8b1c398131642facf9f1a5c6ba2",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "peopolyphenom",
+      "display_name": "Peopoly Phenom",
+      "brand": "Peopoly",
+      "aliases": [
+        "Peopoly Phenom",
+        "PeopolyPhenom"
+      ],
+      "asset": "peopolyphenom.png",
+      "source_group": "MachineConfig",
+      "source_basename": "PeopolyPhenom.png",
+      "source_sha256": "789a2b0f944cd5099c7fdfc10670c7a4ddf0c3dc9e7636c71c51d515ac01c1b2",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "peopolyphenoml",
+      "display_name": "Peopoly Phenom L",
+      "brand": "Peopoly",
+      "aliases": [
+        "Peopoly Phenom L",
+        "PeopolyPhenomL",
+        "Phenom L"
+      ],
+      "asset": "peopolyphenoml.png",
+      "source_group": "MachineConfig",
+      "source_basename": "PeopolyPhenomL.png",
+      "source_sha256": "1f03ffe6f5e9094b52a80cc57f2647e3d18fcb4817c8278c6dc260d9914e24b7",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "peopolyphenomnoir",
+      "display_name": "Peopoly Phenom Noir",
+      "brand": "Peopoly",
+      "aliases": [
+        "Peopoly Phenom Noir",
+        "PeopolyPhenomNoir",
+        "Phenom Noir"
+      ],
+      "asset": "peopolyphenomnoir.png",
+      "source_group": "MachineConfig",
+      "source_basename": "PeopolyPhenomNoir.png",
+      "source_sha256": "b21069ff98a1a9a3461876a4edae92978b52f80c4ed1edc82a7f6f7dfa0a6f19",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "peopolyphenomprime",
+      "display_name": "Peopoly Phenom Prime",
+      "brand": "Peopoly",
+      "aliases": [
+        "Peopoly Phenom Prime",
+        "PeopolyPhenomPrime",
+        "Phenom Prime"
+      ],
+      "asset": "peopolyphenomprime.png",
+      "source_group": "MachineConfig",
+      "source_basename": "PeopolyPhenomPrime.png",
+      "source_sha256": "a4ff16ba8430946bbe7a0d40b81583b248a450b67493bdb65372d37bdffac0f0",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "peopolyphenomxxl",
+      "display_name": "Peopoly Phenom XXL",
+      "brand": "Peopoly",
+      "aliases": [
+        "Peopoly Phenom XXL",
+        "PeopolyPhenomXXL",
+        "Phenom XXL"
+      ],
+      "asset": "peopolyphenomxxl.png",
+      "source_group": "MachineConfig",
+      "source_basename": "PeopolyPhenomXXL.png",
+      "source_sha256": "b7b1f5312190c9270469db6117abed00f924a5fc4712951143ee77dbb1703ee3",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "phrozenshuffle",
+      "display_name": "Phrozen Shuffle",
+      "brand": "Phrozen",
+      "aliases": [
+        "Phrozen Shuffle",
+        "PhrozenShuffle"
+      ],
+      "asset": "phrozenshuffle.png",
+      "source_group": "MachineConfig",
+      "source_basename": "PhrozenShuffle.png",
+      "source_sha256": "fb492c2d1520ae416bf68f7ee046ddacfdcb1d0d4ae331fa12a5b6ae658a72dc",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "phrozenshuffle4k",
+      "display_name": "Phrozen Shuffle 4K",
+      "brand": "Phrozen",
+      "aliases": [
+        "Phrozen Shuffle 4K",
+        "PhrozenShuffle4K",
+        "Shuffle 4K"
+      ],
+      "asset": "phrozenshuffle4k.png",
+      "source_group": "MachineConfig",
+      "source_basename": "PhrozenShuffle4K.png",
+      "source_sha256": "ecbb373615c3db0f2e214dbcd568a595c98ca68f5c83da1aab5ddc8a978f122d",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "phrozenshufflelite",
+      "display_name": "Phrozen Shuffle Lite",
+      "brand": "Phrozen",
+      "aliases": [
+        "Phrozen Shuffle Lite",
+        "PhrozenShuffleLite",
+        "Shuffle Lite"
+      ],
+      "asset": "phrozenshufflelite.png",
+      "source_group": "MachineConfig",
+      "source_basename": "PhrozenShuffleLite.png",
+      "source_sha256": "bf954a0308e4f85bd10eca7a548fb84ec5fe1e630e62e829b18df27463659e83",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "phrozenshufflexl",
+      "display_name": "Phrozen Shuffle XL",
+      "brand": "Phrozen",
+      "aliases": [
+        "Phrozen Shuffle XL",
+        "PhrozenShuffleXL",
+        "Shuffle XL"
+      ],
+      "asset": "phrozenshufflexl.png",
+      "source_group": "MachineConfig",
+      "source_basename": "PhrozenShuffleXL.png",
+      "source_sha256": "b5795fa4653178caba5c2b1f0299856469aba4a3133c5d80175d8b3e35e58fbd",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "phrozenshufflexllite",
+      "display_name": "Phrozen Shuffle XL Lite",
+      "brand": "Phrozen",
+      "aliases": [
+        "Phrozen Shuffle XL Lite",
+        "PhrozenShuffleXLLite",
+        "Shuffle XL Lite"
+      ],
+      "asset": "phrozenshufflexllite.png",
+      "source_group": "MachineConfig",
+      "source_basename": "PhrozenShuffleXLLite.png",
+      "source_sha256": "9362b01b5660e4dfed001b6de9953e52973d751e26de9ea936d466e9726a0f2c",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "phrozensonic",
+      "display_name": "Phrozen Sonic",
+      "brand": "Phrozen",
+      "aliases": [
+        "Phrozen Sonic",
+        "PhrozenSonic"
+      ],
+      "asset": "phrozensonic.png",
+      "source_group": "MachineConfig",
+      "source_basename": "PhrozenSonic.png",
+      "source_sha256": "f130794fecc5c6202c447d8ae7b73b7432d2488a56fd534352463faa02e14ce7",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "phrozensonic4k",
+      "display_name": "Phrozen Sonic 4K",
+      "brand": "Phrozen",
+      "aliases": [
+        "Phrozen Sonic 4K",
+        "PhrozenSonic4K",
+        "Sonic 4K"
+      ],
+      "asset": "phrozensonic4k.png",
+      "source_group": "MachineConfig",
+      "source_basename": "PhrozenSonic4K.png",
+      "source_sha256": "bbdf895c1917e8e706c77bb4d7733e9220bb4ea505e7203ab82cab9bd588b05e",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "phrozensonicmega8k",
+      "display_name": "Phrozen Sonic Mega 8K",
+      "brand": "Phrozen",
+      "aliases": [
+        "Phrozen Sonic Mega 8K",
+        "PhrozenSonicMega8K",
+        "Sonic Mega 8K"
+      ],
+      "asset": "phrozensonicmega8k.png",
+      "source_group": "MachineConfig",
+      "source_basename": "PhrozenSonicMega8K.png",
+      "source_sha256": "a7c4d00be765afc02100091a5c3507d6082595d9b2cfb6141cfb6f91fec04a08",
+      "source_size": [
+        1000,
+        1000
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "phrozensonicmega8ks",
+      "display_name": "Phrozen Sonic Mega 8K S",
+      "brand": "Phrozen",
+      "aliases": [
+        "Phrozen Sonic Mega 8K S",
+        "PhrozenSonicMega8KS",
+        "Sonic Mega 8K S"
+      ],
+      "asset": "phrozensonicmega8ks.png",
+      "source_group": "MachineConfig",
+      "source_basename": "PhrozenSonicMega8KS.png",
+      "source_sha256": "294cd2f9066e8220e5b6f041d40c19265f1956a91eb52dffd2e8b8a2da100583",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "phrozensonicmega8kv2",
+      "display_name": "Phrozen Sonic Mega 8K V2",
+      "brand": "Phrozen",
+      "aliases": [
+        "Phrozen Sonic Mega 8K V2",
+        "PhrozenSonicMega8KV2",
+        "Sonic Mega 8K V2"
+      ],
+      "asset": "phrozensonicmega8kv2.png",
+      "source_group": "MachineConfig",
+      "source_basename": "PhrozenSonicMega8KV2.png",
+      "source_sha256": "708378c894bb7850c8cc15924460ae10bf815d7885ad8244dee68a2839b54403",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "phrozensonicmighty12k",
+      "display_name": "Phrozen Sonic Mighty 12K",
+      "brand": "Phrozen",
+      "aliases": [
+        "Phrozen Sonic Mighty 12K",
+        "PhrozenSonicMighty12K",
+        "Sonic Mighty 12K"
+      ],
+      "asset": "phrozensonicmighty12k.png",
+      "source_group": "MachineConfig",
+      "source_basename": "PhrozenSonicMighty12K.png",
+      "source_sha256": "ba72f6c2de14eba1084fa49d8a9c2771dcb741b69e2bbd7f480584248e76d099",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "phrozensonicmighty4k",
+      "display_name": "Phrozen Sonic Mighty 4K",
+      "brand": "Phrozen",
+      "aliases": [
+        "Phrozen Sonic Mighty 4K",
+        "PhrozenSonicMighty4K",
+        "Sonic Mighty 4K"
+      ],
+      "asset": "phrozensonicmighty4k.png",
+      "source_group": "MachineConfig",
+      "source_basename": "PhrozenSonicMighty4K.png",
+      "source_sha256": "3935a4804d7754e9dc88e63b9df7e2fbdf330eb749123a1132437590c14ac267",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "phrozensonicmighty8k",
+      "display_name": "Phrozen Sonic Mighty 8K",
+      "brand": "Phrozen",
+      "aliases": [
+        "Phrozen Sonic Mighty 8K",
+        "PhrozenSonicMighty8K",
+        "Sonic Mighty 8K"
+      ],
+      "asset": "phrozensonicmighty8k.png",
+      "source_group": "MachineConfig",
+      "source_basename": "PhrozenSonicMighty8K.png",
+      "source_sha256": "34b0343d5154756a41051e41176218ae890b8492232c67a2bf1472de501cdb35",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "phrozensonicmightyrevo",
+      "display_name": "Phrozen Sonic Mighty Revo",
+      "brand": "Phrozen",
+      "aliases": [
+        "Phrozen Sonic Mighty Revo",
+        "PhrozenSonicMightyRevo",
+        "Sonic Mighty Revo"
+      ],
+      "asset": "phrozensonicmightyrevo.png",
+      "source_group": "MachineConfig",
+      "source_basename": "PhrozenSonicMightyRevo.png",
+      "source_sha256": "a6eae92e1a6c1251b1c7185927906128a20642fc196e64428c707f15f484f642",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "phrozensonicmightyrevo16k",
+      "display_name": "Phrozen Sonic Mighty Revo 16K",
+      "brand": "Phrozen",
+      "aliases": [
+        "Phrozen Sonic Mighty Revo 16K",
+        "PhrozenSonicMightyRevo16K",
+        "Sonic Mighty Revo 16K"
+      ],
+      "asset": "phrozensonicmightyrevo16k.png",
+      "source_group": "MachineConfig",
+      "source_basename": "PhrozenSonicMightyRevo16K.png",
+      "source_sha256": "3a02881957bb57149d029b40fa08b6a3401e7109e8792c01070fbdcb8f58b9b3",
+      "source_size": [
+        877,
+        771
+      ],
+      "asset_size": [
+        320,
+        281
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "phrozensonicmini",
+      "display_name": "Phrozen Sonic Mini",
+      "brand": "Phrozen",
+      "aliases": [
+        "Phrozen Sonic Mini",
+        "PhrozenSonicMini",
+        "Sonic Mini"
+      ],
+      "asset": "phrozensonicmini.png",
+      "source_group": "MachineConfig",
+      "source_basename": "PhrozenSonicMini.png",
+      "source_sha256": "dc077b001325d1ecc9ba7eabdc57b29afcb9c8840982bbf076310ca6a8b9f9eb",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "phrozensonicmini4k",
+      "display_name": "Phrozen Sonic Mini 4K",
+      "brand": "Phrozen",
+      "aliases": [
+        "Phrozen Sonic Mini 4K",
+        "PhrozenSonicMini4K",
+        "Sonic Mini 4K"
+      ],
+      "asset": "phrozensonicmini4k.png",
+      "source_group": "MachineConfig",
+      "source_basename": "PhrozenSonicMini4K.png",
+      "source_sha256": "613cd6f01921ee3d9fee23cbcea5cf904f78b8ca389a390086ae627825c60672",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "phrozensonicmini8k",
+      "display_name": "Phrozen Sonic Mini 8K",
+      "brand": "Phrozen",
+      "aliases": [
+        "Phrozen Sonic Mini 8K",
+        "PhrozenSonicMini8K",
+        "Sonic Mini 8K"
+      ],
+      "asset": "phrozensonicmini8k.png",
+      "source_group": "MachineConfig",
+      "source_basename": "PhrozenSonicMini8K.png",
+      "source_sha256": "1ab653d57a04429a66feafe00b3ba54c5751dc3b14bbceab17ad2a4a60b9a43d",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "phrozensonicmini8ks",
+      "display_name": "Phrozen Sonic Mini 8K S",
+      "brand": "Phrozen",
+      "aliases": [
+        "Phrozen Sonic Mini 8K S",
+        "PhrozenSonicMini8KS",
+        "Sonic Mini 8K S"
+      ],
+      "asset": "phrozensonicmini8ks.png",
+      "source_group": "MachineConfig",
+      "source_basename": "PhrozenSonicMini8KS.png",
+      "source_sha256": "1ab653d57a04429a66feafe00b3ba54c5751dc3b14bbceab17ad2a4a60b9a43d",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "phrozensonicxl4k",
+      "display_name": "Phrozen Sonic XL 4K",
+      "brand": "Phrozen",
+      "aliases": [
+        "Phrozen Sonic XL 4K",
+        "PhrozenSonicXL4K",
+        "Sonic XL 4K"
+      ],
+      "asset": "phrozensonicxl4k.png",
+      "source_group": "MachineConfig",
+      "source_basename": "PhrozenSonicXL4K.png",
+      "source_sha256": "55eb82b865235bd996414448217b180786a0f9bcb135ff2e01828cc3af7e0e14",
+      "source_size": [
+        1000,
+        1000
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "phrozentransform",
+      "display_name": "Phrozen Transform",
+      "brand": "Phrozen",
+      "aliases": [
+        "Phrozen Transform",
+        "PhrozenTransform"
+      ],
+      "asset": "phrozentransform.png",
+      "source_group": "MachineConfig",
+      "source_basename": "PhrozenTransform.png",
+      "source_sha256": "79e8aaf4037d8a7c8d6704be5d43f723b3a4f3e04b159c28d2d90ce8738f4730",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "piocreatc01",
+      "display_name": "PIOCREAT C01",
+      "brand": "PIOCREAT",
+      "aliases": [
+        "C01",
+        "PIOCREAT C01",
+        "PIOCREATC01"
+      ],
+      "asset": "piocreatc01.png",
+      "source_group": "MachineConfig",
+      "source_basename": "PIOCREATC01.png",
+      "source_sha256": "6e91035def4b56d558fe470103bfcd22bce0f1b73c2a8fd94ad81e805eb0fdd9",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "piocreatc02",
+      "display_name": "PIOCREAT C02",
+      "brand": "PIOCREAT",
+      "aliases": [
+        "C02",
+        "PIOCREAT C02",
+        "PIOCREATC02"
+      ],
+      "asset": "piocreatc02.png",
+      "source_group": "MachineConfig",
+      "source_basename": "PIOCREATC02.png",
+      "source_sha256": "13e5d28634931e6b3e91d19a730c4e86adc9449f086dcc1c3e97ee648df3695e",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "pionextmini",
+      "display_name": "PioNext Mini",
+      "brand": "PioNext",
+      "aliases": [
+        "PioNext Mini",
+        "PioNextMini"
+      ],
+      "asset": "pionextmini.png",
+      "source_group": "MachineConfig",
+      "source_basename": "PioNextMini.png",
+      "source_sha256": "9af1c5f16d6e3de6dcd91265356ece1b2cd3bbf41054a4432b8e3ad03da294b1",
+      "source_size": [
+        736,
+        556
+      ],
+      "asset_size": [
+        320,
+        242
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "pionextultra",
+      "display_name": "PioNext Ultra",
+      "brand": "PioNext",
+      "aliases": [
+        "PioNext Ultra",
+        "PioNextUltra"
+      ],
+      "asset": "pionextultra.png",
+      "source_group": "MachineConfig",
+      "source_basename": "PioNextUltra.png",
+      "source_sha256": "f3f3341df3cb30d2037829f7c2f7322667dccf1c641a237d2c50413c6386696f",
+      "source_size": [
+        922,
+        922
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "qidi608mono",
+      "display_name": "QIDI 6.08 mono",
+      "brand": "QIDI",
+      "aliases": [
+        "6.08 mono",
+        "QIDI 6.08 mono",
+        "QIDI6.08mono"
+      ],
+      "asset": "qidi608mono.png",
+      "source_group": "MachineConfig",
+      "source_basename": "QIDI6.08mono.png",
+      "source_sha256": "eadc8fe549462ec824a1963566b355055a737d1770bb919d0b1eb78c16524481",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "qidiiboxmono",
+      "display_name": "QIDI i-box mono",
+      "brand": "QIDI",
+      "aliases": [
+        "i-box mono",
+        "QIDI i-box mono",
+        "QIDIiboxmono"
+      ],
+      "asset": "qidiiboxmono.png",
+      "source_group": "MachineConfig",
+      "source_basename": "QIDIiboxmono.png",
+      "source_sha256": "a5257f4e66765344fe44fc229b5e3f9f64bb28bec19da6aecc1168bd1cdfbab5",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "qidisbox",
+      "display_name": "QIDI S-box",
+      "brand": "QIDI",
+      "aliases": [
+        "QIDI S-box",
+        "QIDISbox",
+        "S-box"
+      ],
+      "asset": "qidisbox.png",
+      "source_group": "MachineConfig",
+      "source_basename": "QIDISbox.png",
+      "source_sha256": "78ead5baeb51341ad4cd761a2e0381fab84bb027ee4145297bd2286cc7405e79",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "qidishadow55s",
+      "display_name": "QIDI Shadow5.5s",
+      "brand": "QIDI",
+      "aliases": [
+        "QIDI Shadow5.5s",
+        "QIDIShadow5.5s",
+        "Shadow5.5s"
+      ],
+      "asset": "qidishadow55s.png",
+      "source_group": "MachineConfig",
+      "source_basename": "QIDIShadow5.5s.png",
+      "source_sha256": "faa2289a157d15d20b92681aa4e5f70de1f7e6907cf6e970fb3f41edaa3e4aef",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "qidishadow60pro",
+      "display_name": "QIDI Shadow6.0 Pro",
+      "brand": "QIDI",
+      "aliases": [
+        "QIDI Shadow6.0 Pro",
+        "QIDIShadow6.0Pro",
+        "Shadow6.0 Pro"
+      ],
+      "asset": "qidishadow60pro.png",
+      "source_group": "MachineConfig",
+      "source_basename": "QIDIShadow6.0Pro.png",
+      "source_sha256": "cda7ac22da2599161e76241392b546217ae858e0fb224354b8ec0f642eaf40bb",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "sparkmakerfhd",
+      "display_name": "SparkMaker FHD",
+      "brand": "SparkMaker",
+      "aliases": [
+        "FHD",
+        "SparkMaker FHD",
+        "SparkMakerFHD"
+      ],
+      "asset": "sparkmakerfhd.png",
+      "source_group": "MachineConfig",
+      "source_basename": "SparkMakerFHD.png",
+      "source_sha256": "55e8ab015ce701f15334b1f2cea9e914fd3c03e0012ee984c1a6990eb81b0d25",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "sparkmakeroriginal",
+      "display_name": "SparkMaker Original",
+      "brand": "SparkMaker",
+      "aliases": [
+        "Original",
+        "SparkMaker Original",
+        "SparkMakerOriginal"
+      ],
+      "asset": "sparkmakeroriginal.png",
+      "source_group": "MachineConfig",
+      "source_basename": "SparkMakerOriginal.png",
+      "source_sha256": "3b401e22a2541544476da149c28e3a3d9fa06cced3e9703cfd394649f3d75532",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "uniformationgk3",
+      "display_name": "UniFormation GK3",
+      "brand": "UniFormation",
+      "aliases": [
+        "GK3",
+        "UniFormation GK3",
+        "UniFormationGK3"
+      ],
+      "asset": "uniformationgk3.png",
+      "source_group": "MachineConfig",
+      "source_basename": "UniFormationGK3.png",
+      "source_sha256": "1534b1ba5faea43d63f2fb4a3b92ece1648a5748ded58c2cae3f487abe8f085a",
+      "source_size": [
+        1600,
+        1600
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "uniformationgk3pro",
+      "display_name": "UniFormation GK3 Pro",
+      "brand": "UniFormation",
+      "aliases": [
+        "GK3 Pro",
+        "UniFormation GK3 Pro",
+        "UniFormationGK3Pro"
+      ],
+      "asset": "uniformationgk3pro.png",
+      "source_group": "MachineConfig",
+      "source_basename": "UniFormationGK3Pro.png",
+      "source_sha256": "b613fb1d5762a275c402726e454703e9e25b97e8ef289b4022e5618b4675d16b",
+      "source_size": [
+        1600,
+        1600
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "uniformationgk3ultra",
+      "display_name": "UniFormation GK3 Ultra",
+      "brand": "UniFormation",
+      "aliases": [
+        "GK3 Ultra",
+        "UniFormation GK3 Ultra",
+        "UniFormationGK3Ultra"
+      ],
+      "asset": "uniformationgk3ultra.png",
+      "source_group": "MachineConfig",
+      "source_basename": "UniFormationGK3Ultra.png",
+      "source_sha256": "f76cb3da392ad7f3afc7af9dd3254200400a72e18fd3662e3da6249ddb9ff1ec",
+      "source_size": [
+        800,
+        800
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "MachineConfig image basename; HALOT brand follows list.cfgx"
+    },
+    {
+      "key": "uniformationgktwo",
+      "display_name": "UniFormation GKtwo",
+      "brand": "UniFormation",
+      "aliases": [
+        "GKtwo",
+        "UniFormation GKtwo",
+        "UniFormationGKtwo"
+      ],
+      "asset": "uniformationgktwo.png",
+      "source_group": "MachineConfig",
+      "source_basename": "UniFormationGKtwo.png",
+      "source_sha256": "34b740f4390ae55e778a808c19b9e55feb93342692ee004c24f6e26c9c63aa79",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "voxelabceres89",
+      "display_name": "Voxelab Ceres 8.9",
+      "brand": "Voxelab",
+      "aliases": [
+        "Ceres 8.9",
+        "Voxelab Ceres 8.9",
+        "VoxelabCeres8.9"
+      ],
+      "asset": "voxelabceres89.png",
+      "source_group": "MachineConfig",
+      "source_basename": "VoxelabCeres8.9.png",
+      "source_sha256": "b30e30612432525641df3502c9156d7fd48bee0b226afa177b6c7fd33f9ef53c",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "voxelabpolaris55",
+      "display_name": "Voxelab Polaris 5.5",
+      "brand": "Voxelab",
+      "aliases": [
+        "Polaris 5.5",
+        "Voxelab Polaris 5.5",
+        "VoxelabPolaris5.5"
+      ],
+      "asset": "voxelabpolaris55.png",
+      "source_group": "MachineConfig",
+      "source_basename": "VoxelabPolaris5.5.png",
+      "source_sha256": "ff1dd5e957a1c10a31fdc8fca374b90b3e20f9dedf1fe644162f765d2c5bf36d",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "voxelabproxima6",
+      "display_name": "Voxelab Proxima 6",
+      "brand": "Voxelab",
+      "aliases": [
+        "Proxima 6",
+        "Voxelab Proxima 6",
+        "VoxelabProxima6"
+      ],
+      "asset": "voxelabproxima6.png",
+      "source_group": "MachineConfig",
+      "source_basename": "VoxelabProxima6.png",
+      "source_sha256": "cbcfd8f113aa9da8c90359c8b959402afd9c6d5e42ecb065ef5e2da981cdfc8e",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "wanhaocgrminimono",
+      "display_name": "WanHao CGR Mini Mono",
+      "brand": "WanHao",
+      "aliases": [
+        "CGR Mini Mono",
+        "WanHao CGR Mini Mono",
+        "WanHaoCGRMiniMono"
+      ],
+      "asset": "wanhaocgrminimono.png",
+      "source_group": "MachineConfig",
+      "source_basename": "WanHaoCGRMiniMono.png",
+      "source_sha256": "a7ec27fd6e9684d63dcb6fe7dc0fc48e921b143a6f3094f0c9e1017367d39067",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "wanhaocgrmono",
+      "display_name": "WanHao CGR Mono",
+      "brand": "WanHao",
+      "aliases": [
+        "CGR Mono",
+        "WanHao CGR Mono",
+        "WanHaoCGRMono"
+      ],
+      "asset": "wanhaocgrmono.png",
+      "source_group": "MachineConfig",
+      "source_basename": "WanHaoCGRMono.png",
+      "source_sha256": "130bca5958148e523904614452df6038848c2cbccd326d81a1b1fe31975fe9ce",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "wanhaod7",
+      "display_name": "WanHao D7",
+      "brand": "WanHao",
+      "aliases": [
+        "D7",
+        "WanHao D7",
+        "WanHaoD7"
+      ],
+      "asset": "wanhaod7.png",
+      "source_group": "MachineConfig",
+      "source_basename": "WanHaoD7.png",
+      "source_sha256": "09a53eac26eff398eef9913a79a4081ca1affc570b1927c98c7e75074e9343da",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "wanhaod8",
+      "display_name": "WanHao D8",
+      "brand": "WanHao",
+      "aliases": [
+        "D8",
+        "WanHao D8",
+        "WanHaoD8"
+      ],
+      "asset": "wanhaod8.png",
+      "source_group": "MachineConfig",
+      "source_basename": "WanHaoD8.png",
+      "source_sha256": "d2cabc7081ec7b08892711c58b4f2fd7fee5988a4a584044d9e8f9139e24d7fd",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    },
+    {
+      "key": "zortraxinkspire",
+      "display_name": "Zortrax Inkspire",
+      "brand": "Zortrax",
+      "aliases": [
+        "Inkspire",
+        "Zortrax Inkspire",
+        "ZortraxInkspire"
+      ],
+      "asset": "zortraxinkspire.png",
+      "source_group": "MachineConfig",
+      "source_basename": "ZortraxInkspire.png",
+      "source_sha256": "3cfe8241bdf2405a6d383507863f94ea9428c7777db317c213c3872405c98b2c",
+      "source_size": [
+        400,
+        400
+      ],
+      "asset_size": [
+        320,
+        320
+      ],
+      "matching_basis": "list.cfgx machine_model and image_path"
+    }
+  ]
+}
