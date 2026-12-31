@@ -201,6 +201,6 @@ the WebView2 desktop; `app.py` is a historical Chinese Tk fallback.
 
 The local model catalog contains 173 models across 24 brands. Image provenance
 and upstream ownership are documented in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-Original code, documentation and mascot artwork use [MIT](LICENSE); third-party
+Original code, documentation and mascot artwork use [MITNC-1.1](LICENSE); third-party
 model images/libraries retain their own terms. See [DESIGN.md](DESIGN.md) for
 architecture and operating limits.
